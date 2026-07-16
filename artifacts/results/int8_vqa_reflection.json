@@ -1,0 +1,65 @@
+{
+  "environment": {
+    "platform": "macOS-26.5.1-arm64-arm-64bit",
+    "torch": "2.10.0"
+  },
+  "input": {
+    "model": "artifacts/models/paligemma-3b-mix-224",
+    "image": "data/samples/sample.jpg",
+    "prompt": "answer en What is reflected in the water?"
+  },
+  "reference": {
+    "load": {
+      "model": "artifacts/models/paligemma-3b-mix-224",
+      "precision": "bf16",
+      "device": "mps",
+      "dtype": "bfloat16",
+      "group_size": null,
+      "excluded_modules": [],
+      "parameter_storage_gib": 5.445383520796895
+    },
+    "load_seconds": 2.734,
+    "output": "trees",
+    "timing": {
+      "prompt_tokens": 267,
+      "generated_tokens": 2,
+      "generation_seconds": 0.3411,
+      "tokens_per_second": 5.8642
+    }
+  },
+  "candidate": {
+    "load": {
+      "model": "artifacts/models/paligemma-3b-mix-224",
+      "precision": "metal8-mixed",
+      "device": "mps",
+      "dtype": "bfloat16",
+      "group_size": 64,
+      "excluded_modules": [
+        "model.vision_tower",
+        "model.multi_modal_projector",
+        "lm_head"
+      ],
+      "parameter_storage_gib": 3.715036841109395
+    },
+    "load_seconds": 3.892,
+    "output": "trees",
+    "timing": {
+      "prompt_tokens": 267,
+      "generated_tokens": 2,
+      "generation_seconds": 0.5157,
+      "tokens_per_second": 3.878
+    }
+  },
+  "comparison": {
+    "top1_agreement": true,
+    "cosine_similarity": 0.99963999,
+    "kl_divergence": 0.00022772,
+    "text_similarity": 1.0,
+    "storage_reduction_percent": 31.78,
+    "throughput_speedup": 0.661
+  },
+  "interpretation": {
+    "quality_gate_pass": true,
+    "quality_gate": "top1=true, cosine>=0.99, KL<=0.05, text_similarity>=0.90"
+  }
+}

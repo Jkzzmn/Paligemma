@@ -1,0 +1,296 @@
+{
+  "name": "COCO-Caption2017-val-offset0-n30",
+  "source": "lmms-lab/COCO-Caption2017",
+  "split": "val",
+  "offset": 0,
+  "split_role": "evaluation",
+  "sample_count": 22,
+  "cases": [
+    {
+      "id": "000000472678.jpg",
+      "image": "data/benchmarks/coco30/images/000000472678.jpg",
+      "prompt": "caption en",
+      "references": [
+        "An office cubicle with multiple computers in it",
+        "An office desk with two flat panel monitors.",
+        "An office desk with two computer screens, books diagrams and a phone on it.",
+        "Two computer monitors are placed beside each other on a desk.",
+        "A desk with two monitors depicting security cameras."
+      ],
+      "source_url": "http://images.cocodataset.org/val2017/000000472678.jpg"
+    },
+    {
+      "id": "000000314251.jpg",
+      "image": "data/benchmarks/coco30/images/000000314251.jpg",
+      "prompt": "caption en",
+      "references": [
+        "A parade of motorcycles is going through a group of tall trees.",
+        "A group of motorcyclists drive down a tree lined street.",
+        "A group of motorcycles down a long street filled with trees on either side.",
+        "A group of people riding mopeds through a park.",
+        "A group of scooters rides down a street"
+      ],
+      "source_url": "http://images.cocodataset.org/val2017/000000314251.jpg"
+    },
+    {
+      "id": "000000223747.jpg",
+      "image": "data/benchmarks/coco30/images/000000223747.jpg",
+      "prompt": "caption en",
+      "references": [
+        "a man sleeping with his cat next to him",
+        "A young man and his cute cat enjoy a nap together.",
+        "A man is sleeping with his head on a pillow.",
+        "Man sleeping in his bedroom next to a cat.",
+        "Man sleeping next to a cat on a bed. "
+      ],
+      "source_url": "http://images.cocodataset.org/val2017/000000223747.jpg"
+    },
+    {
+      "id": "000000109976.jpg",
+      "image": "data/benchmarks/coco30/images/000000109976.jpg",
+      "prompt": "caption en",
+      "references": [
+        "An all white kitchen with an electric stovetop. ",
+        "A white stove sits between two small counter tops.",
+        "Close up of a white kitchen setup with a coffee maker on counter.",
+        "A white stove and cabinet inside a kitchen.",
+        "This is a small kitchen with white cabinets and appliances."
+      ],
+      "source_url": "http://images.cocodataset.org/val2017/000000109976.jpg"
+    },
+    {
+      "id": "000000012667.jpg",
+      "image": "data/benchmarks/coco30/images/000000012667.jpg",
+      "prompt": "caption en",
+      "references": [
+        "The telephone has a banana where the receiver should be.",
+        "A banana replacing the phone on an answering machine",
+        "A phone with a banana where the receiver should be.",
+        "A telephone has it receiver replaced with a banana.",
+        "A banana placed on a phone on a table."
+      ],
+      "source_url": "http://images.cocodataset.org/val2017/000000012667.jpg"
+    },
+    {
+      "id": "000000482917.jpg",
+      "image": "data/benchmarks/coco30/images/000000482917.jpg",
+      "prompt": "caption en",
+      "references": [
+        "A dog sitting between its masters feet on a footstool watching tv\n",
+        "A dog between the feet of a person looking at a TV.",
+        "A dog and a person are watching television together.",
+        "A person is sitting with their dog watching tv.",
+        "A man relaxing at home, watching television with his dog."
+      ],
+      "source_url": "http://images.cocodataset.org/val2017/000000482917.jpg"
+    },
+    {
+      "id": "000000534605.jpg",
+      "image": "data/benchmarks/coco30/images/000000534605.jpg",
+      "prompt": "caption en",
+      "references": [
+        "Man in motorcycle leathers standing in front of a group of bikes",
+        "Bikers, dressed in their gear, standing near their motorcycles.",
+        "A group of men stand next to their bicycles.",
+        "Three men standing around their motorcycles in a parking lot.",
+        "Group of three motorcyclists standing in front of their motorcycles."
+      ],
+      "source_url": "http://images.cocodataset.org/val2017/000000534605.jpg"
+    },
+    {
+      "id": "000000289393.jpg",
+      "image": "data/benchmarks/coco30/images/000000289393.jpg",
+      "prompt": "caption en",
+      "references": [
+        "Set of toy animals sitting in front of a red wooden wagon.",
+        "Several toy animals - a bull, giraffe, deer and parakeet.",
+        "Some toy animals on the ground near a picture",
+        "Children's toy animals are strewn across a floor.",
+        "A display of vintage animal toys on the floor."
+      ],
+      "source_url": "http://images.cocodataset.org/val2017/000000289393.jpg"
+    },
+    {
+      "id": "000000561256.jpg",
+      "image": "data/benchmarks/coco30/images/000000561256.jpg",
+      "prompt": "caption en",
+      "references": [
+        "A woman wearing a hat & pink top takes a selfie in front of a bathroom mirror.",
+        "A woman in a flowered dress taking a selfie in a bathroom mirror.",
+        "An older woman in a flower dress takes a self photo in the mirror.",
+        "A woman in a yellow bathroom is holding a camera.",
+        "A woman taking a picture of herself in a bathroom."
+      ],
+      "source_url": "http://images.cocodataset.org/val2017/000000561256.jpg"
+    },
+    {
+      "id": "000000338325.jpg",
+      "image": "data/benchmarks/coco30/images/000000338325.jpg",
+      "prompt": "caption en",
+      "references": [
+        "A striped plane flying up into the sky as the sun shines behind it.",
+        "An airplane is ascending into the white sky",
+        "An American Airlines plane is in the sky",
+        "A red, white, and blue plane is in the sky.",
+        "A plane flies through the sky at an angle. "
+      ],
+      "source_url": "http://images.cocodataset.org/val2017/000000338325.jpg"
+    },
+    {
+      "id": "000000065485.jpg",
+      "image": "data/benchmarks/coco30/images/000000065485.jpg",
+      "prompt": "caption en",
+      "references": [
+        "A dog driving an SUV in an open grass covered field.",
+        "A dog sits in the front seat of a jeep. ",
+        "A dog is sitting inside a red car.",
+        "A red truck has a black dog in the drivers chair.",
+        "A dog sitting in the front seat of a truck."
+      ],
+      "source_url": "http://images.cocodataset.org/val2017/000000065485.jpg"
+    },
+    {
+      "id": "000000226662.jpg",
+      "image": "data/benchmarks/coco30/images/000000226662.jpg",
+      "prompt": "caption en",
+      "references": [
+        "A customized motorcycle with more in the background.",
+        "A black and white photograph of a motorcycle.",
+        "Black and white photo of a parked motorcycle",
+        "Several custom made motorcycles on display while riders chat.",
+        "A customized motorcycle with a large rear and skinny front tire"
+      ],
+      "source_url": "http://images.cocodataset.org/val2017/000000226662.jpg"
+    },
+    {
+      "id": "000000011511.jpg",
+      "image": "data/benchmarks/coco30/images/000000011511.jpg",
+      "prompt": "caption en",
+      "references": [
+        "A sculpture of two women stting on a bench with their purses on the ground while people standing in a line behind them. ",
+        "A metal statue of two women sits on a bench in a city street.",
+        "A statue of two women with purses sitting on a bench. ",
+        "A statue of two people sitting on a bench.",
+        "A metal statue of two women sitting on a bench."
+      ],
+      "source_url": "http://images.cocodataset.org/val2017/000000011511.jpg"
+    },
+    {
+      "id": "000000221754.jpg",
+      "image": "data/benchmarks/coco30/images/000000221754.jpg",
+      "prompt": "caption en",
+      "references": [
+        "There is very little traffic at this city intersection.",
+        "An urban intersection with stoplights on a cloudy day.",
+        "a city street with multiple bildings and a street light",
+        "A four cross street of a downtown area.",
+        "A wide empty street corner filled with buildings."
+      ],
+      "source_url": "http://images.cocodataset.org/val2017/000000221754.jpg"
+    },
+    {
+      "id": "000000249025.jpg",
+      "image": "data/benchmarks/coco30/images/000000249025.jpg",
+      "prompt": "caption en",
+      "references": [
+        "An orange reddish rose in a vase filled with water on top of a table.",
+        "A yellow rose in a clear vase filled with water.",
+        "There are two yellow flowers inside a vase.",
+        "A beautiful yellow rose is seen in a small vase.",
+        "Two orange roses in a small vase with water. "
+      ],
+      "source_url": "http://images.cocodataset.org/val2017/000000249025.jpg"
+    },
+    {
+      "id": "000000255965.jpg",
+      "image": "data/benchmarks/coco30/images/000000255965.jpg",
+      "prompt": "caption en",
+      "references": [
+        "A cat pausing as it's picture is taken.",
+        "A blue eyed tabby cat crouched on the ground. ",
+        "A black cat with white stomach takes a pose.",
+        "A cat sitting on a street corner looking at the camera.",
+        "a stripped cat sitting near a brick wall"
+      ],
+      "source_url": "http://images.cocodataset.org/val2017/000000255965.jpg"
+    },
+    {
+      "id": "000000051598.jpg",
+      "image": "data/benchmarks/coco30/images/000000051598.jpg",
+      "prompt": "caption en",
+      "references": [
+        "A black trash bag in a restroom next to a sink.",
+        "a garbage bag in a white lighted bathroom",
+        "The bathroom has a wall sink, medicine cabinet, toothbrush holder, and bare walls.",
+        "A door is open to a white bathroom that has a black garbage back on the floor.",
+        "The bathroom door is open with the light on."
+      ],
+      "source_url": "http://images.cocodataset.org/val2017/000000051598.jpg"
+    },
+    {
+      "id": "000000445846.jpg",
+      "image": "data/benchmarks/coco30/images/000000445846.jpg",
+      "prompt": "caption en",
+      "references": [
+        "A clean kitchen with the windows white and open.",
+        "Spacious white kitchen with brown cabinetry, sink and appliances. ",
+        "An office kitchen with open windows and no food.",
+        "An extremely plain, and outdated white colored kitchen",
+        "A kitchen scene is shown with cabinets and appliances."
+      ],
+      "source_url": "http://images.cocodataset.org/val2017/000000445846.jpg"
+    },
+    {
+      "id": "000000192871.jpg",
+      "image": "data/benchmarks/coco30/images/000000192871.jpg",
+      "prompt": "caption en",
+      "references": [
+        "A glass bowl filled with oranges on a table.",
+        "A close up of oranges and apples in a bowl.",
+        "A glass bowl has oranges and apples in it.",
+        "A glass bowl full of oranges and apples.",
+        "One apple and several oranges sit in a bowl."
+      ],
+      "source_url": "http://images.cocodataset.org/val2017/000000192871.jpg"
+    },
+    {
+      "id": "000000365642.jpg",
+      "image": "data/benchmarks/coco30/images/000000365642.jpg",
+      "prompt": "caption en",
+      "references": [
+        "A young attractive woman sitting on a toilette on the side of a street.",
+        "A person sitting on a stool on the street.",
+        "A woman sitting on a bucket on the side of a street. ",
+        "A woman is sitting on a stool on a sidewalk.",
+        "A woman in a coat, sitting outside on a toilet."
+      ],
+      "source_url": "http://images.cocodataset.org/val2017/000000365642.jpg"
+    },
+    {
+      "id": "000000393569.jpg",
+      "image": "data/benchmarks/coco30/images/000000393569.jpg",
+      "prompt": "caption en",
+      "references": [
+        "A young woman using a laptop computer while sitting on a bunk bed.",
+        "A person that is sitting in a bed facing out.",
+        "A young girl sits in the bottom bunk of her bunkbed.",
+        "A bedroom with bunk beds and the bathroom next door.",
+        "Three people live in one room who share a bathroom."
+      ],
+      "source_url": "http://images.cocodataset.org/val2017/000000393569.jpg"
+    },
+    {
+      "id": "000000116479.jpg",
+      "image": "data/benchmarks/coco30/images/000000116479.jpg",
+      "prompt": "caption en",
+      "references": [
+        "An old victorian style bed frame in a bedroom.",
+        "A bed in a bedroom with a white covering next to a doorway.",
+        "A canopy bed with white see through curtains. ",
+        "a white bed and a ceiling fan light ",
+        "A poster bed with canopy in a room. "
+      ],
+      "source_url": "http://images.cocodataset.org/val2017/000000116479.jpg"
+    }
+  ]
+}

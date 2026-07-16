@@ -1,0 +1,65 @@
+{
+  "environment": {
+    "platform": "macOS-26.5.1-arm64-arm-64bit",
+    "torch": "2.10.0"
+  },
+  "input": {
+    "model": "artifacts/models/paligemma-3b-mix-224",
+    "image": "data/samples/sample.jpg",
+    "prompt": "caption en"
+  },
+  "reference": {
+    "load": {
+      "model": "artifacts/models/paligemma-3b-mix-224",
+      "precision": "bf16",
+      "device": "mps",
+      "dtype": "bfloat16",
+      "group_size": null,
+      "excluded_modules": [],
+      "parameter_storage_gib": 5.445383520796895
+    },
+    "load_seconds": 3.1388,
+    "output": "A river with snow on the ground and trees.",
+    "timing": {
+      "prompt_tokens": 260,
+      "generated_tokens": 11,
+      "generation_seconds": 0.8183,
+      "tokens_per_second": 13.4433
+    }
+  },
+  "candidate": {
+    "load": {
+      "model": "artifacts/models/paligemma-3b-mix-224",
+      "precision": "metal4-mixed",
+      "device": "mps",
+      "dtype": "bfloat16",
+      "group_size": 64,
+      "excluded_modules": [
+        "model.vision_tower",
+        "model.multi_modal_projector",
+        "lm_head"
+      ],
+      "parameter_storage_gib": 2.792185278609395
+    },
+    "load_seconds": 3.7501,
+    "output": "A river with snow on the ground and trees.",
+    "timing": {
+      "prompt_tokens": 260,
+      "generated_tokens": 11,
+      "generation_seconds": 1.0456,
+      "tokens_per_second": 10.5205
+    }
+  },
+  "comparison": {
+    "top1_agreement": true,
+    "cosine_similarity": 0.9838841,
+    "kl_divergence": 0.04462239,
+    "text_similarity": 1.0,
+    "storage_reduction_percent": 48.72,
+    "throughput_speedup": 0.783
+  },
+  "interpretation": {
+    "quality_gate_pass": false,
+    "quality_gate": "top1=true, cosine>=0.99, KL<=0.05, text_similarity>=0.90"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "environment": {
+    "platform": "macOS-26.5.1-arm64-arm-64bit",
+    "torch": "2.10.0"
+  },
+  "input": {
+    "model": "artifacts/models/paligemma-3b-mix-224",
+    "image": "data/samples/sample.jpg",
+    "prompt": "caption en"
+  },
+  "reference": {
+    "load": {
+      "model": "artifacts/models/paligemma-3b-mix-224",
+      "precision": "bf16",
+      "device": "mps",
+      "dtype": "bfloat16",
+      "group_size": null,
+      "excluded_modules": [],
+      "parameter_storage_gib": 5.445383520796895
+    },
+    "load_seconds": 2.8812,
+    "output": "A river with snow on the ground and trees.",
+    "timing": {
+      "prompt_tokens": 260,
+      "generated_tokens": 11,
+      "generation_seconds": 0.8361,
+      "tokens_per_second": 13.1563
+    }
+  },
+  "candidate": {
+    "load": {
+      "model": "artifacts/models/paligemma-3b-mix-224",
+      "precision": "metal4-mixed",
+      "device": "mps",
+      "dtype": "bfloat16",
+      "group_size": 32,
+      "excluded_modules": [
+        "model.vision_tower",
+        "model.multi_modal_projector",
+        "lm_head"
+      ],
+      "parameter_storage_gib": 2.907541723921895
+    },
+    "load_seconds": 4.1388,
+    "output": "A river flows through a snowy landscape, with trees lining the banks. The snow is white and covers the ground and the river bank. A small lake lies in",
+    "timing": {
+      "prompt_tokens": 260,
+      "generated_tokens": 32,
+      "generation_seconds": 2.5937,
+      "tokens_per_second": 12.3378
+    }
+  },
+  "comparison": {
+    "top1_agreement": true,
+    "cosine_similarity": 0.96709275,
+    "kl_divergence": 0.01520665,
+    "text_similarity": 0.416667,
+    "storage_reduction_percent": 46.61,
+    "throughput_speedup": 0.938
+  },
+  "interpretation": {
+    "quality_gate_pass": false,
+    "quality_gate": "top1=true, cosine>=0.99, KL<=0.05, text_similarity>=0.90"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "model": "google/paligemma-3b-mix-224",
+  "reference_precision": "bf16",
+  "candidate_precision": "metal8-mixed",
+  "group_size": 64,
+  "preserve_modules": [
+    "model.vision_tower",
+    "model.multi_modal_projector",
+    "lm_head"
+  ],
+  "quality_gate": {
+    "top1_agreement": true,
+    "minimum_cosine_similarity": 0.99,
+    "maximum_kl_divergence": 0.05,
+    "minimum_text_similarity": 0.9
+  }
+}

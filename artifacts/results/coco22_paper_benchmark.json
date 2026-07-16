@@ -1,0 +1,1978 @@
+{
+  "experiment": {
+    "model": "artifacts/models/paligemma-3b-mix-224",
+    "manifest": "data/benchmarks/coco30/evaluation_manifest.json",
+    "calibration_profile": "artifacts/calibration/awmp_profile.json",
+    "calibration_samples": 8,
+    "holdout_samples": 22,
+    "prompt": [
+      "caption en"
+    ],
+    "decoding": "greedy",
+    "max_new_tokens": 32,
+    "quality_gate": "exact>=0.90, top1>=0.95, cosine>=0.99, KL<=0.05",
+    "human_reference_metric_note": "Diagnostic lexical metrics; not official COCO CIDEr."
+  },
+  "environment": {
+    "platform": "macOS-26.5.1-arm64-arm-64bit",
+    "torch": "2.10.0"
+  },
+  "awmp_profile_summary": {
+    "method": "AWMP-4",
+    "selected_modules": 42,
+    "total_scored_modules": 126,
+    "actual_preserved_parameter_fraction": 0.1537037037037037
+  },
+  "variants": {
+    "BF16": {
+      "name": "BF16",
+      "load": {
+        "model": "artifacts/models/paligemma-3b-mix-224",
+        "precision": "bf16",
+        "device": "mps",
+        "dtype": "bfloat16",
+        "group_size": null,
+        "excluded_modules": [],
+        "parameter_storage_gib": 5.445383520796895
+      },
+      "load_seconds": 3.0611,
+      "aggregate": {
+        "sample_count": 22,
+        "mean_max_token_f1": 0.5847581704052965,
+        "mean_max_rouge_l": 0.5339642522119975,
+        "total_generated_tokens": 328,
+        "total_generation_seconds": 19.9379,
+        "tokens_per_second": 16.4511
+      },
+      "cases": [
+        {
+          "id": "000000472678.jpg",
+          "output": "A desk with two computer monitors and a phone.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 11,
+            "generation_seconds": 0.8117,
+            "tokens_per_second": 13.5511
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.6086956521739131,
+            "max_rouge_l": 0.6086956521739131
+          }
+        },
+        {
+          "id": "000000314251.jpg",
+          "output": "A group of people riding motorcycles down a street.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 11,
+            "generation_seconds": 0.6951,
+            "tokens_per_second": 15.8262
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.7058823529411765,
+            "max_rouge_l": 0.7058823529411765
+          }
+        },
+        {
+          "id": "000000223747.jpg",
+          "output": "A man is sleeping on a bed with a cat.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 12,
+            "generation_seconds": 0.7469,
+            "tokens_per_second": 16.0663
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.7368421052631577,
+            "max_rouge_l": 0.6
+          }
+        },
+        {
+          "id": "000000109976.jpg",
+          "output": "A kitchen with a white stove, microwave, and coffee maker. The kitchen has white cabinets with silver knobs, a white microwave above the stove, and a white",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 32,
+            "generation_seconds": 1.8225,
+            "tokens_per_second": 17.5579
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.35000000000000003,
+            "max_rouge_l": 0.32432432432432434
+          }
+        },
+        {
+          "id": "000000012667.jpg",
+          "output": "A banana is sitting on a telephone on a desk.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 12,
+            "generation_seconds": 0.7583,
+            "tokens_per_second": 15.8239
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.631578947368421,
+            "max_rouge_l": 0.631578947368421
+          }
+        },
+        {
+          "id": "000000482917.jpg",
+          "output": "A dog is sitting between a person's legs.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 12,
+            "generation_seconds": 0.7465,
+            "tokens_per_second": 16.0742
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.5555555555555556,
+            "max_rouge_l": 0.4761904761904762
+          }
+        },
+        {
+          "id": "000000534605.jpg",
+          "output": "A group of men standing around parked motorcycles.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 10,
+            "generation_seconds": 0.6494,
+            "tokens_per_second": 15.3987
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.5555555555555556,
+            "max_rouge_l": 0.47058823529411764
+          }
+        },
+        {
+          "id": "000000289393.jpg",
+          "output": "A group of toy animals on a table.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 10,
+            "generation_seconds": 0.6572,
+            "tokens_per_second": 15.2163
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.47058823529411764,
+            "max_rouge_l": 0.47058823529411764
+          }
+        },
+        {
+          "id": "000000561256.jpg",
+          "output": "A woman in a bathroom taking a selfie.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 10,
+            "generation_seconds": 0.6487,
+            "tokens_per_second": 15.4152
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.7777777777777777,
+            "max_rouge_l": 0.6666666666666667
+          }
+        },
+        {
+          "id": "000000338325.jpg",
+          "output": "A large jetliner flies through a cloudy sky.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 11,
+            "generation_seconds": 0.6954,
+            "tokens_per_second": 15.8182
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.47058823529411764,
+            "max_rouge_l": 0.47058823529411764
+          }
+        },
+        {
+          "id": "000000065485.jpg",
+          "output": "A dog is sitting in the driver's seat of a red and gray truck.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 18,
+            "generation_seconds": 1.0488,
+            "tokens_per_second": 17.1623
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.7200000000000001,
+            "max_rouge_l": 0.7200000000000001
+          }
+        },
+        {
+          "id": "000000226662.jpg",
+          "output": "A black and white photo of a motorcycle.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 10,
+            "generation_seconds": 0.6683,
+            "tokens_per_second": 14.9629
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.875,
+            "max_rouge_l": 0.875
+          }
+        },
+        {
+          "id": "000000011511.jpg",
+          "output": "In this image we can see statues of two persons sitting on the bench. In the background, we can see people standing on the ground and a building.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 32,
+            "generation_seconds": 1.7473,
+            "tokens_per_second": 18.3137
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.4313725490196078,
+            "max_rouge_l": 0.3137254901960784
+          }
+        },
+        {
+          "id": "000000221754.jpg",
+          "output": "In this image we can see buildings, trees, vehicles, traffic signal, poles, boards, wires, sky and clouds.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 26,
+            "generation_seconds": 1.4576,
+            "tokens_per_second": 17.8371
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.15384615384615383,
+            "max_rouge_l": 0.07999999999999999
+          }
+        },
+        {
+          "id": "000000249025.jpg",
+          "output": "A vase with water and two yellow roses in it.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 12,
+            "generation_seconds": 0.7661,
+            "tokens_per_second": 15.6648
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.7368421052631577,
+            "max_rouge_l": 0.4210526315789474
+          }
+        },
+        {
+          "id": "000000255965.jpg",
+          "output": "A cat is sitting on the floor.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 9,
+            "generation_seconds": 0.6001,
+            "tokens_per_second": 14.9975
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.5555555555555556,
+            "max_rouge_l": 0.5555555555555556
+          }
+        },
+        {
+          "id": "000000051598.jpg",
+          "output": "A bathroom with a sink, mirror, and a door. The sink is white with a silver faucet and a black trash bag. The mirror is above the sink",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 32,
+            "generation_seconds": 1.7478,
+            "tokens_per_second": 18.3088
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.39999999999999997,
+            "max_rouge_l": 0.3111111111111111
+          }
+        },
+        {
+          "id": "000000445846.jpg",
+          "output": "A kitchen with a sink, stove, and refrigerator.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 12,
+            "generation_seconds": 0.7669,
+            "tokens_per_second": 15.6484
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.47058823529411764,
+            "max_rouge_l": 0.47058823529411764
+          }
+        },
+        {
+          "id": "000000192871.jpg",
+          "output": "A glass bowl filled with oranges and an apple.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 11,
+            "generation_seconds": 0.697,
+            "tokens_per_second": 15.7811
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.6666666666666666,
+            "max_rouge_l": 0.6666666666666666
+          }
+        },
+        {
+          "id": "000000365642.jpg",
+          "output": "A woman sitting on a toilet on the sidewalk.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 11,
+            "generation_seconds": 0.6968,
+            "tokens_per_second": 15.7873
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.7368421052631577,
+            "max_rouge_l": 0.7368421052631577
+          }
+        },
+        {
+          "id": "000000393569.jpg",
+          "output": "A woman sitting on a bunk bed in a small room.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 13,
+            "generation_seconds": 0.7983,
+            "tokens_per_second": 16.2856
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.6666666666666667,
+            "max_rouge_l": 0.5833333333333334
+          }
+        },
+        {
+          "id": "000000116479.jpg",
+          "output": "A bed with a canopy and a green blanket.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 11,
+            "generation_seconds": 0.7112,
+            "tokens_per_second": 15.4673
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.5882352941176471,
+            "max_rouge_l": 0.5882352941176471
+          }
+        }
+      ]
+    },
+    "Metal INT8 mixed": {
+      "name": "Metal INT8 mixed",
+      "load": {
+        "model": "artifacts/models/paligemma-3b-mix-224",
+        "precision": "metal8-mixed",
+        "device": "mps",
+        "dtype": "bfloat16",
+        "group_size": 64,
+        "excluded_modules": [
+          "model.vision_tower",
+          "model.multi_modal_projector",
+          "lm_head"
+        ],
+        "parameter_storage_gib": 3.715036841109395
+      },
+      "load_seconds": 3.9965,
+      "aggregate": {
+        "sample_count": 22,
+        "mean_max_token_f1": 0.582506552054607,
+        "mean_max_rouge_l": 0.531712633861308,
+        "total_generated_tokens": 330,
+        "total_generation_seconds": 28.4008,
+        "tokens_per_second": 11.6194
+      },
+      "cases": [
+        {
+          "id": "000000472678.jpg",
+          "output": "A desk with two computer monitors and a phone.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 11,
+            "generation_seconds": 1.0433,
+            "tokens_per_second": 10.5438
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.6086956521739131,
+            "max_rouge_l": 0.6086956521739131
+          }
+        },
+        {
+          "id": "000000314251.jpg",
+          "output": "A group of people riding motorcycles down a street.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 11,
+            "generation_seconds": 1.0379,
+            "tokens_per_second": 10.5983
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.7058823529411765,
+            "max_rouge_l": 0.7058823529411765
+          }
+        },
+        {
+          "id": "000000223747.jpg",
+          "output": "A man is sleeping on a bed with a cat.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 12,
+            "generation_seconds": 1.0917,
+            "tokens_per_second": 10.9925
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.7368421052631577,
+            "max_rouge_l": 0.6
+          }
+        },
+        {
+          "id": "000000109976.jpg",
+          "output": "A kitchen with a white stove, microwave, and coffee maker. The kitchen has white cabinets with silver knobs, a white microwave above the stove, and a white",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 32,
+            "generation_seconds": 2.3224,
+            "tokens_per_second": 13.7787
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.35000000000000003,
+            "max_rouge_l": 0.32432432432432434
+          }
+        },
+        {
+          "id": "000000012667.jpg",
+          "output": "A banana is sitting on a telephone on a desk.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 12,
+            "generation_seconds": 1.1119,
+            "tokens_per_second": 10.7923
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.631578947368421,
+            "max_rouge_l": 0.631578947368421
+          }
+        },
+        {
+          "id": "000000482917.jpg",
+          "output": "A dog is sitting between a person's legs.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 12,
+            "generation_seconds": 1.0955,
+            "tokens_per_second": 10.9536
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.5555555555555556,
+            "max_rouge_l": 0.4761904761904762
+          }
+        },
+        {
+          "id": "000000534605.jpg",
+          "output": "A group of men standing around parked motorcycles.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 10,
+            "generation_seconds": 0.9741,
+            "tokens_per_second": 10.2659
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.5555555555555556,
+            "max_rouge_l": 0.47058823529411764
+          }
+        },
+        {
+          "id": "000000289393.jpg",
+          "output": "A group of toy animals are standing on a table.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 12,
+            "generation_seconds": 1.092,
+            "tokens_per_second": 10.9893
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.4210526315789474,
+            "max_rouge_l": 0.4210526315789474
+          }
+        },
+        {
+          "id": "000000561256.jpg",
+          "output": "A woman in a bathroom taking a selfie.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 10,
+            "generation_seconds": 1.022,
+            "tokens_per_second": 9.7849
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.7777777777777777,
+            "max_rouge_l": 0.6666666666666667
+          }
+        },
+        {
+          "id": "000000338325.jpg",
+          "output": "A large jetliner flies through a cloudy sky.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 11,
+            "generation_seconds": 1.0354,
+            "tokens_per_second": 10.6238
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.47058823529411764,
+            "max_rouge_l": 0.47058823529411764
+          }
+        },
+        {
+          "id": "000000065485.jpg",
+          "output": "A dog is sitting in the driver's seat of a red and gray truck.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 18,
+            "generation_seconds": 1.4685,
+            "tokens_per_second": 12.257
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.7200000000000001,
+            "max_rouge_l": 0.7200000000000001
+          }
+        },
+        {
+          "id": "000000226662.jpg",
+          "output": "A black and white photo of a motorcycle.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 10,
+            "generation_seconds": 1.024,
+            "tokens_per_second": 9.7656
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.875,
+            "max_rouge_l": 0.875
+          }
+        },
+        {
+          "id": "000000011511.jpg",
+          "output": "In this image we can see statues of two persons sitting on the bench. In the background, we can see people standing on the ground and a building.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 32,
+            "generation_seconds": 2.3401,
+            "tokens_per_second": 13.6746
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.4313725490196078,
+            "max_rouge_l": 0.3137254901960784
+          }
+        },
+        {
+          "id": "000000221754.jpg",
+          "output": "In this image we can see buildings, trees, vehicles, traffic signal, poles, boards, wires, sky and clouds.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 26,
+            "generation_seconds": 1.9856,
+            "tokens_per_second": 13.0943
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.15384615384615383,
+            "max_rouge_l": 0.07999999999999999
+          }
+        },
+        {
+          "id": "000000249025.jpg",
+          "output": "A vase with water and two yellow roses in it.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 12,
+            "generation_seconds": 1.1236,
+            "tokens_per_second": 10.6796
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.7368421052631577,
+            "max_rouge_l": 0.4210526315789474
+          }
+        },
+        {
+          "id": "000000255965.jpg",
+          "output": "A cat is sitting on the floor.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 9,
+            "generation_seconds": 0.9147,
+            "tokens_per_second": 9.8395
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.5555555555555556,
+            "max_rouge_l": 0.5555555555555556
+          }
+        },
+        {
+          "id": "000000051598.jpg",
+          "output": "A bathroom with a sink, mirror, and a door. The sink is white with a silver faucet and a black trash bag. The mirror is above the sink",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 32,
+            "generation_seconds": 2.327,
+            "tokens_per_second": 13.7514
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.39999999999999997,
+            "max_rouge_l": 0.3111111111111111
+          }
+        },
+        {
+          "id": "000000445846.jpg",
+          "output": "A kitchen with a sink, stove, and refrigerator.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 12,
+            "generation_seconds": 1.1209,
+            "tokens_per_second": 10.7053
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.47058823529411764,
+            "max_rouge_l": 0.47058823529411764
+          }
+        },
+        {
+          "id": "000000192871.jpg",
+          "output": "A glass bowl filled with oranges and an apple.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 11,
+            "generation_seconds": 1.0345,
+            "tokens_per_second": 10.633
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.6666666666666666,
+            "max_rouge_l": 0.6666666666666666
+          }
+        },
+        {
+          "id": "000000365642.jpg",
+          "output": "A woman sitting on a toilet on the sidewalk.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 11,
+            "generation_seconds": 1.037,
+            "tokens_per_second": 10.6071
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.7368421052631577,
+            "max_rouge_l": 0.7368421052631577
+          }
+        },
+        {
+          "id": "000000393569.jpg",
+          "output": "A woman sitting on a bunk bed in a small room.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 13,
+            "generation_seconds": 1.1609,
+            "tokens_per_second": 11.1983
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.6666666666666667,
+            "max_rouge_l": 0.5833333333333334
+          }
+        },
+        {
+          "id": "000000116479.jpg",
+          "output": "A bed with a canopy and a green blanket.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 11,
+            "generation_seconds": 1.0378,
+            "tokens_per_second": 10.5996
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.5882352941176471,
+            "max_rouge_l": 0.5882352941176471
+          }
+        }
+      ]
+    },
+    "Metal INT4 mixed": {
+      "name": "Metal INT4 mixed",
+      "load": {
+        "model": "artifacts/models/paligemma-3b-mix-224",
+        "precision": "metal4-mixed",
+        "device": "mps",
+        "dtype": "bfloat16",
+        "group_size": 64,
+        "excluded_modules": [
+          "model.vision_tower",
+          "model.multi_modal_projector",
+          "lm_head"
+        ],
+        "parameter_storage_gib": 2.792185278609395
+      },
+      "load_seconds": 3.9701,
+      "aggregate": {
+        "sample_count": 22,
+        "mean_max_token_f1": 0.5525035889912104,
+        "mean_max_rouge_l": 0.5011451060158105,
+        "total_generated_tokens": 409,
+        "total_generation_seconds": 33.1703,
+        "tokens_per_second": 12.3303
+      },
+      "cases": [
+        {
+          "id": "000000472678.jpg",
+          "output": "A desk with two computer monitors, a phone, and a bottle of water.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 17,
+            "generation_seconds": 1.4057,
+            "tokens_per_second": 12.0932
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.5185185185185186,
+            "max_rouge_l": 0.4761904761904762
+          }
+        },
+        {
+          "id": "000000314251.jpg",
+          "output": "A group of people riding motorcycles down a street.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 11,
+            "generation_seconds": 1.0502,
+            "tokens_per_second": 10.4739
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.7058823529411765,
+            "max_rouge_l": 0.7058823529411765
+          }
+        },
+        {
+          "id": "000000223747.jpg",
+          "output": "A man is sleeping on a bed with a cat.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 12,
+            "generation_seconds": 1.0926,
+            "tokens_per_second": 10.9832
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.7368421052631577,
+            "max_rouge_l": 0.6
+          }
+        },
+        {
+          "id": "000000109976.jpg",
+          "output": "A kitchen with a white stove, microwave, and coffee maker. The kitchen has white cabinets, a white stove, a white microwave, and a white coffee maker",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 32,
+            "generation_seconds": 2.3782,
+            "tokens_per_second": 13.4557
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.3589743589743589,
+            "max_rouge_l": 0.33333333333333337
+          }
+        },
+        {
+          "id": "000000012667.jpg",
+          "output": "A banana is on a telephone on a desk.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 11,
+            "generation_seconds": 1.0474,
+            "tokens_per_second": 10.5022
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.6666666666666666,
+            "max_rouge_l": 0.6666666666666666
+          }
+        },
+        {
+          "id": "000000482917.jpg",
+          "output": "A dog is laying between a person's legs as they watch television.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 16,
+            "generation_seconds": 1.3404,
+            "tokens_per_second": 11.937
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.4545454545454546,
+            "max_rouge_l": 0.4545454545454546
+          }
+        },
+        {
+          "id": "000000534605.jpg",
+          "output": "A group of men standing around parked motorcycles.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 10,
+            "generation_seconds": 0.9947,
+            "tokens_per_second": 10.0534
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.5555555555555556,
+            "max_rouge_l": 0.47058823529411764
+          }
+        },
+        {
+          "id": "000000289393.jpg",
+          "output": "A group of toy animals are standing on a table.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 12,
+            "generation_seconds": 1.0894,
+            "tokens_per_second": 11.0149
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.4210526315789474,
+            "max_rouge_l": 0.4210526315789474
+          }
+        },
+        {
+          "id": "000000561256.jpg",
+          "output": "A woman in a bathroom taking a selfie in the mirror.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 13,
+            "generation_seconds": 1.1477,
+            "tokens_per_second": 11.327
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.8333333333333333,
+            "max_rouge_l": 0.7500000000000001
+          }
+        },
+        {
+          "id": "000000338325.jpg",
+          "output": "A large jetliner flies through a cloudy sky, its wings slicing through the air. The plane's tail and wing are prominent features, while the cockpit and",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 32,
+            "generation_seconds": 2.3079,
+            "tokens_per_second": 13.8651
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.3333333333333333,
+            "max_rouge_l": 0.2222222222222222
+          }
+        },
+        {
+          "id": "000000065485.jpg",
+          "output": "A dog is sitting in the driver's seat of a red and gray truck.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 18,
+            "generation_seconds": 1.484,
+            "tokens_per_second": 12.129
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.7200000000000001,
+            "max_rouge_l": 0.7200000000000001
+          }
+        },
+        {
+          "id": "000000226662.jpg",
+          "output": "A black and white photo of a motorcycle.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 10,
+            "generation_seconds": 0.9878,
+            "tokens_per_second": 10.1237
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.875,
+            "max_rouge_l": 0.875
+          }
+        },
+        {
+          "id": "000000011511.jpg",
+          "output": "In this image we can see statues of two persons sitting on the bench. Here we can see a bag and a bag on the ground. Here we can see",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 32,
+            "generation_seconds": 2.3166,
+            "tokens_per_second": 13.8134
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.3773584905660377,
+            "max_rouge_l": 0.26415094339622636
+          }
+        },
+        {
+          "id": "000000221754.jpg",
+          "output": "In this image we can see a road, traffic signal, trees, buildings, vehicles, people and the sky in the background.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 27,
+            "generation_seconds": 2.0281,
+            "tokens_per_second": 13.3131
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.14285714285714288,
+            "max_rouge_l": 0.14285714285714288
+          }
+        },
+        {
+          "id": "000000249025.jpg",
+          "output": "A vase with water and two yellow roses in it.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 12,
+            "generation_seconds": 1.1118,
+            "tokens_per_second": 10.7934
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.7368421052631577,
+            "max_rouge_l": 0.4210526315789474
+          }
+        },
+        {
+          "id": "000000255965.jpg",
+          "output": "A cat is standing on a sidewalk near a brick wall.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 13,
+            "generation_seconds": 1.1471,
+            "tokens_per_second": 11.3331
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.631578947368421,
+            "max_rouge_l": 0.631578947368421
+          }
+        },
+        {
+          "id": "000000051598.jpg",
+          "output": "A bathroom with a white sink, mirror, and door. The sink has a silver faucet and a white porcelain sink. The mirror is mounted on the wall and",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 32,
+            "generation_seconds": 2.337,
+            "tokens_per_second": 13.6928
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.4444444444444445,
+            "max_rouge_l": 0.3111111111111111
+          }
+        },
+        {
+          "id": "000000445846.jpg",
+          "output": "A kitchen with a sink, stove, and refrigerator. The kitchen has a white dishwasher, a white microwave, and a white refrigerator. There is also a red",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 32,
+            "generation_seconds": 2.3516,
+            "tokens_per_second": 13.6075
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.3428571428571429,
+            "max_rouge_l": 0.3428571428571429
+          }
+        },
+        {
+          "id": "000000192871.jpg",
+          "output": "A glass bowl filled with oranges and an apple. The bowl is clear and the fruit is reflected in the light. The apple is yellow and the orange is orange",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 32,
+            "generation_seconds": 2.3257,
+            "tokens_per_second": 13.7592
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.30769230769230765,
+            "max_rouge_l": 0.30769230769230765
+          }
+        },
+        {
+          "id": "000000365642.jpg",
+          "output": "A woman sitting on a toilet on the sidewalk.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 11,
+            "generation_seconds": 1.0478,
+            "tokens_per_second": 10.4982
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.7368421052631577,
+            "max_rouge_l": 0.7368421052631577
+          }
+        },
+        {
+          "id": "000000393569.jpg",
+          "output": "A woman sitting on a bunk bed in a small bathroom.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 13,
+            "generation_seconds": 1.152,
+            "tokens_per_second": 11.2851
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.6666666666666667,
+            "max_rouge_l": 0.5833333333333334
+          }
+        },
+        {
+          "id": "000000116479.jpg",
+          "output": "A bed with a canopy and a green blanket.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 11,
+            "generation_seconds": 1.0266,
+            "tokens_per_second": 10.7153
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.5882352941176471,
+            "max_rouge_l": 0.5882352941176471
+          }
+        }
+      ]
+    },
+    "AWMP-4": {
+      "name": "AWMP-4",
+      "load": {
+        "model": "artifacts/models/paligemma-3b-mix-224",
+        "precision": "metal4-awmp",
+        "device": "mps",
+        "dtype": "bfloat16",
+        "group_size": 64,
+        "excluded_modules": [
+          "model.vision_tower",
+          "model.multi_modal_projector",
+          "lm_head",
+          "model.language_model.layers.9.self_attn.v_proj",
+          "model.language_model.layers.0.mlp.up_proj",
+          "model.language_model.layers.11.self_attn.v_proj",
+          "model.language_model.layers.14.self_attn.q_proj",
+          "model.language_model.layers.9.self_attn.q_proj",
+          "model.language_model.layers.13.self_attn.v_proj",
+          "model.language_model.layers.10.self_attn.v_proj",
+          "model.language_model.layers.4.self_attn.v_proj",
+          "model.language_model.layers.7.self_attn.v_proj",
+          "model.language_model.layers.17.self_attn.v_proj",
+          "model.language_model.layers.3.self_attn.v_proj",
+          "model.language_model.layers.12.self_attn.v_proj",
+          "model.language_model.layers.11.self_attn.q_proj",
+          "model.language_model.layers.9.self_attn.k_proj",
+          "model.language_model.layers.5.self_attn.v_proj",
+          "model.language_model.layers.16.self_attn.v_proj",
+          "model.language_model.layers.8.self_attn.v_proj",
+          "model.language_model.layers.17.mlp.down_proj",
+          "model.language_model.layers.6.self_attn.v_proj",
+          "model.language_model.layers.13.self_attn.q_proj",
+          "model.language_model.layers.14.self_attn.k_proj",
+          "model.language_model.layers.4.self_attn.q_proj",
+          "model.language_model.layers.2.self_attn.v_proj",
+          "model.language_model.layers.10.self_attn.q_proj",
+          "model.language_model.layers.3.self_attn.q_proj",
+          "model.language_model.layers.2.mlp.up_proj",
+          "model.language_model.layers.12.self_attn.q_proj",
+          "model.language_model.layers.3.self_attn.k_proj",
+          "model.language_model.layers.1.mlp.up_proj",
+          "model.language_model.layers.7.self_attn.q_proj",
+          "model.language_model.layers.1.self_attn.q_proj",
+          "model.language_model.layers.16.self_attn.q_proj",
+          "model.language_model.layers.8.self_attn.q_proj",
+          "model.language_model.layers.8.self_attn.k_proj",
+          "model.language_model.layers.7.self_attn.k_proj",
+          "model.language_model.layers.5.self_attn.q_proj",
+          "model.language_model.layers.4.self_attn.k_proj",
+          "model.language_model.layers.17.self_attn.q_proj",
+          "model.language_model.layers.11.self_attn.k_proj",
+          "model.language_model.layers.17.mlp.up_proj",
+          "model.language_model.layers.0.mlp.down_proj",
+          "model.language_model.layers.1.mlp.down_proj"
+        ],
+        "parameter_storage_gib": 3.19999167509377
+      },
+      "load_seconds": 3.6343,
+      "aggregate": {
+        "sample_count": 22,
+        "mean_max_token_f1": 0.5863378414633631,
+        "mean_max_rouge_l": 0.5337248494688931,
+        "total_generated_tokens": 360,
+        "total_generation_seconds": 28.4124,
+        "tokens_per_second": 12.6705
+      },
+      "cases": [
+        {
+          "id": "000000472678.jpg",
+          "output": "A desk with two computer monitors and a phone.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 11,
+            "generation_seconds": 1.0025,
+            "tokens_per_second": 10.9723
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.6086956521739131,
+            "max_rouge_l": 0.6086956521739131
+          }
+        },
+        {
+          "id": "000000314251.jpg",
+          "output": "A group of people riding motorcycles down a street.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 11,
+            "generation_seconds": 0.9736,
+            "tokens_per_second": 11.2979
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.7058823529411765,
+            "max_rouge_l": 0.7058823529411765
+          }
+        },
+        {
+          "id": "000000223747.jpg",
+          "output": "A man is sleeping on a bed with a cat.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 12,
+            "generation_seconds": 1.0291,
+            "tokens_per_second": 11.6608
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.7368421052631577,
+            "max_rouge_l": 0.6
+          }
+        },
+        {
+          "id": "000000109976.jpg",
+          "output": "A kitchen with a white stove, microwave, and coffee maker. The kitchen has white cabinets, a white stove, a white microwave, and a white coffee maker",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 32,
+            "generation_seconds": 2.2018,
+            "tokens_per_second": 14.5339
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.3589743589743589,
+            "max_rouge_l": 0.33333333333333337
+          }
+        },
+        {
+          "id": "000000012667.jpg",
+          "output": "A banana is on the phone on the desk.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 11,
+            "generation_seconds": 0.9824,
+            "tokens_per_second": 11.1969
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.5555555555555556,
+            "max_rouge_l": 0.5555555555555556
+          }
+        },
+        {
+          "id": "000000482917.jpg",
+          "output": "A dog is laying between a person's legs and watching television.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 15,
+            "generation_seconds": 1.2114,
+            "tokens_per_second": 12.3822
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.6666666666666666,
+            "max_rouge_l": 0.5714285714285715
+          }
+        },
+        {
+          "id": "000000534605.jpg",
+          "output": "A group of men standing around parked motorcycles.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 10,
+            "generation_seconds": 0.9143,
+            "tokens_per_second": 10.9379
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.5555555555555556,
+            "max_rouge_l": 0.47058823529411764
+          }
+        },
+        {
+          "id": "000000289393.jpg",
+          "output": "A group of toy animals are standing on a table.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 12,
+            "generation_seconds": 1.0309,
+            "tokens_per_second": 11.6398
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.4210526315789474,
+            "max_rouge_l": 0.4210526315789474
+          }
+        },
+        {
+          "id": "000000561256.jpg",
+          "output": "A woman in a bathroom taking a selfie in the mirror.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 13,
+            "generation_seconds": 1.0993,
+            "tokens_per_second": 11.826
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.8333333333333333,
+            "max_rouge_l": 0.7500000000000001
+          }
+        },
+        {
+          "id": "000000338325.jpg",
+          "output": "A large jetliner flies through a cloudy sky.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 11,
+            "generation_seconds": 0.9721,
+            "tokens_per_second": 11.3151
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.47058823529411764,
+            "max_rouge_l": 0.47058823529411764
+          }
+        },
+        {
+          "id": "000000065485.jpg",
+          "output": "A dog is sitting in the driver's seat of a red and gray truck.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 18,
+            "generation_seconds": 1.379,
+            "tokens_per_second": 13.0526
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.7200000000000001,
+            "max_rouge_l": 0.7200000000000001
+          }
+        },
+        {
+          "id": "000000226662.jpg",
+          "output": "A black and white photo of a motorcycle.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 10,
+            "generation_seconds": 0.9266,
+            "tokens_per_second": 10.7916
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.875,
+            "max_rouge_l": 0.875
+          }
+        },
+        {
+          "id": "000000011511.jpg",
+          "output": "In this image we can see statues of two persons sitting on the bench. In the background we can see people standing on the ground, poles, wall and a",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 32,
+            "generation_seconds": 2.2067,
+            "tokens_per_second": 14.5016
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.4230769230769231,
+            "max_rouge_l": 0.3076923076923077
+          }
+        },
+        {
+          "id": "000000221754.jpg",
+          "output": "In this image we can see buildings, trees, vehicles, traffic signal, poles, boards, and sky with clouds.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 25,
+            "generation_seconds": 1.7996,
+            "tokens_per_second": 13.892
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.15999999999999998,
+            "max_rouge_l": 0.07999999999999999
+          }
+        },
+        {
+          "id": "000000249025.jpg",
+          "output": "A vase with water and two yellow roses in it.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 12,
+            "generation_seconds": 1.045,
+            "tokens_per_second": 11.4834
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.7368421052631577,
+            "max_rouge_l": 0.4210526315789474
+          }
+        },
+        {
+          "id": "000000255965.jpg",
+          "output": "A cat is standing on the ground near a brick wall.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 13,
+            "generation_seconds": 1.0863,
+            "tokens_per_second": 11.9669
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.631578947368421,
+            "max_rouge_l": 0.631578947368421
+          }
+        },
+        {
+          "id": "000000051598.jpg",
+          "output": "A bathroom with a white sink, mirror, and door. The sink has a silver faucet and a white porcelain sink. The mirror is above the sink and there",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 32,
+            "generation_seconds": 2.197,
+            "tokens_per_second": 14.5654
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.39999999999999997,
+            "max_rouge_l": 0.26666666666666666
+          }
+        },
+        {
+          "id": "000000445846.jpg",
+          "output": "A kitchen with a sink, stove, and refrigerator. The kitchen has a white dishwasher, a white microwave, and a white refrigerator. There is also a red",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 32,
+            "generation_seconds": 2.2138,
+            "tokens_per_second": 14.4551
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.3428571428571429,
+            "max_rouge_l": 0.3428571428571429
+          }
+        },
+        {
+          "id": "000000192871.jpg",
+          "output": "A glass bowl filled with oranges and an apple.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 11,
+            "generation_seconds": 0.9863,
+            "tokens_per_second": 11.153
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.6666666666666666,
+            "max_rouge_l": 0.6666666666666666
+          }
+        },
+        {
+          "id": "000000365642.jpg",
+          "output": "A woman sitting on a toilet on the side of a road.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 14,
+            "generation_seconds": 1.1457,
+            "tokens_per_second": 12.2197
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.8333333333333334,
+            "max_rouge_l": 0.8333333333333334
+          }
+        },
+        {
+          "id": "000000393569.jpg",
+          "output": "A person sitting on a bunk bed in a room.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 12,
+            "generation_seconds": 1.0313,
+            "tokens_per_second": 11.6353
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.608695652173913,
+            "max_rouge_l": 0.5217391304347826
+          }
+        },
+        {
+          "id": "000000116479.jpg",
+          "output": "A bed with a canopy and a green blanket.",
+          "timing": {
+            "prompt_tokens": 260,
+            "generated_tokens": 11,
+            "generation_seconds": 0.9777,
+            "tokens_per_second": 11.2514
+          },
+          "human_reference_metrics": {
+            "max_token_f1": 0.5882352941176471,
+            "max_rouge_l": 0.5882352941176471
+          }
+        }
+      ]
+    }
+  },
+  "comparisons_to_bf16": {
+    "Metal INT8 mixed": {
+      "aggregate": {
+        "generation_exact_match_rate": 0.9545454545454546,
+        "mean_text_similarity": 0.9927048260381593,
+        "next_token_top1_agreement_rate": 1,
+        "mean_cosine_similarity": 0.9990363309090909,
+        "mean_kl_divergence": 0.00061664,
+        "storage_reduction_percent": 31.78,
+        "throughput_vs_bf16": 0.7063,
+        "quality_gate_pass": true
+      },
+      "cases": [
+        {
+          "id": "000000472678.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99976987,
+          "kl_divergence": 0.00083804
+        },
+        {
+          "id": "000000314251.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99864924,
+          "kl_divergence": 0.00031292
+        },
+        {
+          "id": "000000223747.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99977124,
+          "kl_divergence": 0.00045807
+        },
+        {
+          "id": "000000109976.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99984157,
+          "kl_divergence": 0.00012447
+        },
+        {
+          "id": "000000012667.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99963695,
+          "kl_divergence": 0.00038879
+        },
+        {
+          "id": "000000482917.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99932504,
+          "kl_divergence": 0.00045241
+        },
+        {
+          "id": "000000534605.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99977469,
+          "kl_divergence": 0.00045463
+        },
+        {
+          "id": "000000289393.jpg",
+          "generation_exact_match": false,
+          "text_similarity": 0.8395061728395061,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99696088,
+          "kl_divergence": 0.00235736
+        },
+        {
+          "id": "000000561256.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99960756,
+          "kl_divergence": 0.00071732
+        },
+        {
+          "id": "000000338325.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99970216,
+          "kl_divergence": 0.00030174
+        },
+        {
+          "id": "000000065485.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99771553,
+          "kl_divergence": 0.00104383
+        },
+        {
+          "id": "000000226662.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99946749,
+          "kl_divergence": 0.00034187
+        },
+        {
+          "id": "000000011511.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99899286,
+          "kl_divergence": 0.00154209
+        },
+        {
+          "id": "000000221754.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99622345,
+          "kl_divergence": 0.00059012
+        },
+        {
+          "id": "000000249025.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99789083,
+          "kl_divergence": 0.00088287
+        },
+        {
+          "id": "000000255965.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99918216,
+          "kl_divergence": 0.0006014
+        },
+        {
+          "id": "000000051598.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99939072,
+          "kl_divergence": 0.00040045
+        },
+        {
+          "id": "000000445846.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99976373,
+          "kl_divergence": 0.00030506
+        },
+        {
+          "id": "000000192871.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99881911,
+          "kl_divergence": 0.00036906
+        },
+        {
+          "id": "000000365642.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99900091,
+          "kl_divergence": 0.00050825
+        },
+        {
+          "id": "000000393569.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99959421,
+          "kl_divergence": 0.00026334
+        },
+        {
+          "id": "000000116479.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99971908,
+          "kl_divergence": 0.00031199
+        }
+      ]
+    },
+    "Metal INT4 mixed": {
+      "aggregate": {
+        "generation_exact_match_rate": 0.36363636363636365,
+        "mean_text_similarity": 0.8126664711782534,
+        "next_token_top1_agreement_rate": 1,
+        "mean_cosine_similarity": 0.9840340286363636,
+        "mean_kl_divergence": 0.014789340454545455,
+        "storage_reduction_percent": 48.72,
+        "throughput_vs_bf16": 0.7495,
+        "quality_gate_pass": false
+      },
+      "cases": [
+        {
+          "id": "000000472678.jpg",
+          "generation_exact_match": false,
+          "text_similarity": 0.75,
+          "top1_agreement": true,
+          "cosine_similarity": 0.98335493,
+          "kl_divergence": 0.016766
+        },
+        {
+          "id": "000000314251.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.98407269,
+          "kl_divergence": 0.01384812
+        },
+        {
+          "id": "000000223747.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.98600811,
+          "kl_divergence": 0.00964508
+        },
+        {
+          "id": "000000109976.jpg",
+          "generation_exact_match": false,
+          "text_similarity": 0.8486842105263158,
+          "top1_agreement": true,
+          "cosine_similarity": 0.98500663,
+          "kl_divergence": 0.01506993
+        },
+        {
+          "id": "000000012667.jpg",
+          "generation_exact_match": false,
+          "text_similarity": 0.9024390243902439,
+          "top1_agreement": true,
+          "cosine_similarity": 0.97686458,
+          "kl_divergence": 0.01463454
+        },
+        {
+          "id": "000000482917.jpg",
+          "generation_exact_match": false,
+          "text_similarity": 0.6981132075471698,
+          "top1_agreement": true,
+          "cosine_similarity": 0.97628623,
+          "kl_divergence": 0.01237842
+        },
+        {
+          "id": "000000534605.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.9822548,
+          "kl_divergence": 0.00855928
+        },
+        {
+          "id": "000000289393.jpg",
+          "generation_exact_match": false,
+          "text_similarity": 0.8395061728395061,
+          "top1_agreement": true,
+          "cosine_similarity": 0.97948229,
+          "kl_divergence": 0.01489586
+        },
+        {
+          "id": "000000561256.jpg",
+          "generation_exact_match": false,
+          "text_similarity": 0.8444444444444444,
+          "top1_agreement": true,
+          "cosine_similarity": 0.98662698,
+          "kl_divergence": 0.01503139
+        },
+        {
+          "id": "000000338325.jpg",
+          "generation_exact_match": false,
+          "text_similarity": 0.4512820512820513,
+          "top1_agreement": true,
+          "cosine_similarity": 0.98877239,
+          "kl_divergence": 0.01569276
+        },
+        {
+          "id": "000000065485.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.9743374,
+          "kl_divergence": 0.01012964
+        },
+        {
+          "id": "000000226662.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.98525703,
+          "kl_divergence": 0.02077519
+        },
+        {
+          "id": "000000011511.jpg",
+          "generation_exact_match": false,
+          "text_similarity": 0.7725631768953068,
+          "top1_agreement": true,
+          "cosine_similarity": 0.9829067,
+          "kl_divergence": 0.03533125
+        },
+        {
+          "id": "000000221754.jpg",
+          "generation_exact_match": false,
+          "text_similarity": 0.5727272727272728,
+          "top1_agreement": true,
+          "cosine_similarity": 0.9862591,
+          "kl_divergence": 0.03971092
+        },
+        {
+          "id": "000000249025.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.98863375,
+          "kl_divergence": 0.00618913
+        },
+        {
+          "id": "000000255965.jpg",
+          "generation_exact_match": false,
+          "text_similarity": 0.55,
+          "top1_agreement": true,
+          "cosine_similarity": 0.98606193,
+          "kl_divergence": 0.00939276
+        },
+        {
+          "id": "000000051598.jpg",
+          "generation_exact_match": false,
+          "text_similarity": 0.7391304347826086,
+          "top1_agreement": true,
+          "cosine_similarity": 0.98766923,
+          "kl_divergence": 0.00952762
+        },
+        {
+          "id": "000000445846.jpg",
+          "generation_exact_match": false,
+          "text_similarity": 0.48205128205128206,
+          "top1_agreement": true,
+          "cosine_similarity": 0.98950547,
+          "kl_divergence": 0.01276485
+        },
+        {
+          "id": "000000192871.jpg",
+          "generation_exact_match": false,
+          "text_similarity": 0.46938775510204084,
+          "top1_agreement": true,
+          "cosine_similarity": 0.98605525,
+          "kl_divergence": 0.01348825
+        },
+        {
+          "id": "000000365642.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.98653531,
+          "kl_divergence": 0.01150607
+        },
+        {
+          "id": "000000393569.jpg",
+          "generation_exact_match": false,
+          "text_similarity": 0.9583333333333334,
+          "top1_agreement": true,
+          "cosine_similarity": 0.98700577,
+          "kl_divergence": 0.00839812
+        },
+        {
+          "id": "000000116479.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.97979206,
+          "kl_divergence": 0.01163031
+        }
+      ]
+    },
+    "AWMP-4": {
+      "aggregate": {
+        "generation_exact_match_rate": 0.45454545454545453,
+        "mean_text_similarity": 0.8827209931938212,
+        "next_token_top1_agreement_rate": 1,
+        "mean_cosine_similarity": 0.9909266945454546,
+        "mean_kl_divergence": 0.0076205404545454545,
+        "storage_reduction_percent": 41.23,
+        "throughput_vs_bf16": 0.7702,
+        "quality_gate_pass": false
+      },
+      "cases": [
+        {
+          "id": "000000472678.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99477524,
+          "kl_divergence": 0.0107685
+        },
+        {
+          "id": "000000314251.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.98325443,
+          "kl_divergence": 0.00819286
+        },
+        {
+          "id": "000000223747.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99298525,
+          "kl_divergence": 0.00395154
+        },
+        {
+          "id": "000000109976.jpg",
+          "generation_exact_match": false,
+          "text_similarity": 0.8486842105263158,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99218446,
+          "kl_divergence": 0.00616929
+        },
+        {
+          "id": "000000012667.jpg",
+          "generation_exact_match": false,
+          "text_similarity": 0.7560975609756098,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99371636,
+          "kl_divergence": 0.00741952
+        },
+        {
+          "id": "000000482917.jpg",
+          "generation_exact_match": false,
+          "text_similarity": 0.7047619047619048,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99158597,
+          "kl_divergence": 0.00496816
+        },
+        {
+          "id": "000000534605.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.98970592,
+          "kl_divergence": 0.0059772
+        },
+        {
+          "id": "000000289393.jpg",
+          "generation_exact_match": false,
+          "text_similarity": 0.8395061728395061,
+          "top1_agreement": true,
+          "cosine_similarity": 0.98313165,
+          "kl_divergence": 0.00993167
+        },
+        {
+          "id": "000000561256.jpg",
+          "generation_exact_match": false,
+          "text_similarity": 0.8444444444444444,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99257612,
+          "kl_divergence": 0.0043267
+        },
+        {
+          "id": "000000338325.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99289227,
+          "kl_divergence": 0.00642086
+        },
+        {
+          "id": "000000065485.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.98969734,
+          "kl_divergence": 0.00460783
+        },
+        {
+          "id": "000000226662.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.98617911,
+          "kl_divergence": 0.01786962
+        },
+        {
+          "id": "000000011511.jpg",
+          "generation_exact_match": false,
+          "text_similarity": 0.9178082191780822,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99029911,
+          "kl_divergence": 0.02704462
+        },
+        {
+          "id": "000000221754.jpg",
+          "generation_exact_match": false,
+          "text_similarity": 0.9238095238095239,
+          "top1_agreement": true,
+          "cosine_similarity": 0.98973352,
+          "kl_divergence": 0.0082537
+        },
+        {
+          "id": "000000249025.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99302185,
+          "kl_divergence": 0.00758172
+        },
+        {
+          "id": "000000255965.jpg",
+          "generation_exact_match": false,
+          "text_similarity": 0.6,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99053156,
+          "kl_divergence": 0.00585294
+        },
+        {
+          "id": "000000051598.jpg",
+          "generation_exact_match": false,
+          "text_similarity": 0.779783393501805,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99343711,
+          "kl_divergence": 0.00359369
+        },
+        {
+          "id": "000000445846.jpg",
+          "generation_exact_match": false,
+          "text_similarity": 0.48205128205128206,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99322271,
+          "kl_divergence": 0.005202
+        },
+        {
+          "id": "000000192871.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99151039,
+          "kl_divergence": 0.0059715
+        },
+        {
+          "id": "000000365642.jpg",
+          "generation_exact_match": false,
+          "text_similarity": 0.8723404255319149,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99138594,
+          "kl_divergence": 0.00519515
+        },
+        {
+          "id": "000000393569.jpg",
+          "generation_exact_match": false,
+          "text_similarity": 0.8505747126436781,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99313736,
+          "kl_divergence": 0.00379938
+        },
+        {
+          "id": "000000116479.jpg",
+          "generation_exact_match": true,
+          "text_similarity": 1.0,
+          "top1_agreement": true,
+          "cosine_similarity": 0.99142361,
+          "kl_divergence": 0.00455344
+        }
+      ]
+    }
+  }
+}

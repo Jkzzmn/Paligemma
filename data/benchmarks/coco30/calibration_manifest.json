@@ -1,0 +1,114 @@
+{
+  "name": "COCO-Caption2017-val-offset0-n30",
+  "source": "lmms-lab/COCO-Caption2017",
+  "split": "val",
+  "offset": 0,
+  "split_role": "calibration",
+  "sample_count": 8,
+  "cases": [
+    {
+      "id": "000000179765.jpg",
+      "image": "data/benchmarks/coco30/images/000000179765.jpg",
+      "prompt": "caption en",
+      "references": [
+        "A black Honda motorcycle parked in front of a garage.",
+        "A Honda motorcycle parked in a grass driveway",
+        "A black Honda motorcycle with a dark burgundy seat.",
+        "Ma motorcycle parked on the gravel in front of a garage",
+        "A motorcycle with its brake extended standing outside"
+      ],
+      "source_url": "http://images.cocodataset.org/val2017/000000179765.jpg"
+    },
+    {
+      "id": "000000190236.jpg",
+      "image": "data/benchmarks/coco30/images/000000190236.jpg",
+      "prompt": "caption en",
+      "references": [
+        "An office cubicle with four different types of computers.",
+        "The home office space seems to be very cluttered.",
+        "an office with desk computer and chair and laptop.",
+        "Office setting with a lot of computer screens.",
+        "A desk and chair in an office cubicle."
+      ],
+      "source_url": "http://images.cocodataset.org/val2017/000000190236.jpg"
+    },
+    {
+      "id": "000000331352.jpg",
+      "image": "data/benchmarks/coco30/images/000000331352.jpg",
+      "prompt": "caption en",
+      "references": [
+        "A small closed toilet in a cramped space.",
+        "A tan toilet and sink combination in a small room.",
+        "This is an advanced toilet with a sink and control panel.",
+        "A close-up picture of a toilet with a fountain.",
+        "Off white toilet with a faucet and controls. "
+      ],
+      "source_url": "http://images.cocodataset.org/val2017/000000331352.jpg"
+    },
+    {
+      "id": "000000517069.jpg",
+      "image": "data/benchmarks/coco30/images/000000517069.jpg",
+      "prompt": "caption en",
+      "references": [
+        "Two women waiting at a bench next to a street.",
+        "A woman sitting on a bench and a woman standing waiting for the bus.",
+        "A woman sitting on a bench in the middle of the city",
+        "A woman sitting on a bench and a woman standing behind the bench at a bus stop",
+        "A woman and another woman waiting at a stop."
+      ],
+      "source_url": "http://images.cocodataset.org/val2017/000000517069.jpg"
+    },
+    {
+      "id": "000000182417.jpg",
+      "image": "data/benchmarks/coco30/images/000000182417.jpg",
+      "prompt": "caption en",
+      "references": [
+        "A beautiful dessert waiting to be shared by two people",
+        "There is a piece of cake on a plate with decorations on it.",
+        "Creamy cheesecake dessert with whip cream and caramel.",
+        "An extravagant dessert on a plate overlooking the water.",
+        "This is a picture of an extremely fancy desert."
+      ],
+      "source_url": "http://images.cocodataset.org/val2017/000000182417.jpg"
+    },
+    {
+      "id": "000000046378.jpg",
+      "image": "data/benchmarks/coco30/images/000000046378.jpg",
+      "prompt": "caption en",
+      "references": [
+        "A cat eating a bird it has caught.",
+        "A white cat caught a bird outside on a patio.",
+        "Grey house cat devours a song bird on a door step",
+        "A long haired cat eating a dead bird.",
+        "A cat eating a dead bird on the ground."
+      ],
+      "source_url": "http://images.cocodataset.org/val2017/000000046378.jpg"
+    },
+    {
+      "id": "000000093437.jpg",
+      "image": "data/benchmarks/coco30/images/000000093437.jpg",
+      "prompt": "caption en",
+      "references": [
+        "A shot of an elderly man inside a kitchen.",
+        "An old man is wearing an odd hat",
+        "An older man is wearing a funny hat in his dining room.",
+        "A man in a jacket and hat looks at the camera.",
+        "An old man standing in a kitchen posing for a picture."
+      ],
+      "source_url": "http://images.cocodataset.org/val2017/000000093437.jpg"
+    },
+    {
+      "id": "000000172330.jpg",
+      "image": "data/benchmarks/coco30/images/000000172330.jpg",
+      "prompt": "caption en",
+      "references": [
+        "A cat in between two cars in a parking lot.",
+        "A cat stands between two parked cars on a grassy sidewalk. ",
+        "A cat at attention between two parked cars.",
+        "A grey and white cat watches from between parked cars.",
+        "A grey and white cat standing in the grass in a parking lot. "
+      ],
+      "source_url": "http://images.cocodataset.org/val2017/000000172330.jpg"
+    }
+  ]
+}

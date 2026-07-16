@@ -1,10 +1,8 @@
+"""Educational, non-quantized PyTorch implementation of the SigLIP vision tower."""
+
 from typing import Optional, Tuple
 import torch
 import torch.nn as nn
-
-# -------------------- [ADD] --------------------
-# 8비트 양자화를 위해 bitsandbytes 라이브러리 임포트
-# -------------------- [END ADD] --------------------
 
 class SiglipVisionConfig:
     # Siglip Vision Transformer의 설정값을 담는 클래스
@@ -44,7 +42,6 @@ class SiglipVisionEmbeddings(nn.Module):
         self.image_size = config.image_size
         self.patch_size = config.patch_size
 
-        # Conv2d는 8비트 양자화 대상이 아니므로 그대로 유지
         self.patch_embedding = nn.Conv2d(
             in_channels=config.num_channels,
             out_channels=self.embed_dim,
@@ -83,13 +80,10 @@ class SiglipAttention(nn.Module):
         self.scale = self.head_dim**-0.5
         self.dropout = config.attention_dropout
 
-        # -------------------- [MODIFIED: 8-bit 양자화 적용] --------------------
-        # nn.Linear -> bnb.Linear8bitLt로 변경
         self.k_proj = nn.Linear(self.embed_dim, self.embed_dim)
         self.v_proj = nn.Linear(self.embed_dim, self.embed_dim)
         self.q_proj = nn.Linear(self.embed_dim, self.embed_dim)
         self.out_proj = nn.Linear(self.embed_dim, self.embed_dim)
-        # -------------------- [END MODIFIED] --------------------
 
     def forward(
         self,
@@ -136,11 +130,8 @@ class SiglipMLP(nn.Module):
         super().__init__()
         self.config = config
         
-        # -------------------- [MODIFIED: 8-bit 양자화 적용] --------------------
-        # nn.Linear -> bnb.Linear8bitLt로 변경
         self.fc1 = nn.Linear(config.hidden_size, config.intermediate_size)
         self.fc2 = nn.Linear(config.intermediate_size, config.hidden_size)
-        # -------------------- [END MODIFIED] --------------------
 
     def forward(self, hidden_states: torch.Tensor) -> torch.Tensor:
         hidden_states = self.fc1(hidden_states)

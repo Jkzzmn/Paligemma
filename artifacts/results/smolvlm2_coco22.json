@@ -1,0 +1,277 @@
+{
+  "experiment": {
+    "manifest": "data/benchmarks/coco30/evaluation_manifest.json",
+    "holdout_samples": 22,
+    "max_new_tokens": 32,
+    "decoding": "greedy",
+    "metric_note": "Token-F1 and ROUGE-L are lexical diagnostics, not official CIDEr."
+  },
+  "environment": {
+    "platform": "macOS-26.5.1-arm64-arm-64bit",
+    "torch": "2.10.0"
+  },
+  "models": [
+    {
+      "name": "SmolVLM2-2.2B-Instruct",
+      "model_id": "HuggingFaceTB/SmolVLM2-2.2B-Instruct",
+      "family": "smolvlm",
+      "precision": "BF16",
+      "parameter_count": 2246784880,
+      "parameter_storage_gib": 4.184963196516037,
+      "load_seconds": 2.0040457080031047,
+      "prompt": "Describe this image in one concise sentence.",
+      "aggregate": {
+        "sample_count": 22,
+        "mean_max_token_f1": 0.5838100112139908,
+        "mean_max_rouge_l": 0.5483250492903162,
+        "total_generated_tokens": 354,
+        "total_generation_seconds": 287.7421615370549,
+        "tokens_per_second": 1.2302680917840136
+      },
+      "cases": [
+        {
+          "id": "000000472678.jpg",
+          "output": "A cluttered desk with multiple computer monitors and papers.",
+          "generated_tokens": 12,
+          "generation_seconds": 3.5353372500103433,
+          "tokens_per_second": 3.3943013498825017,
+          "human_reference_metrics": {
+            "max_token_f1": 0.47058823529411764,
+            "max_rouge_l": 0.47058823529411764
+          }
+        },
+        {
+          "id": "000000314251.jpg",
+          "output": "A street lined with tall trees and a blue sign with white text.",
+          "generated_tokens": 15,
+          "generation_seconds": 4.137598917004652,
+          "tokens_per_second": 3.625290972102972,
+          "human_reference_metrics": {
+            "max_token_f1": 0.3703703703703704,
+            "max_rouge_l": 0.29629629629629634
+          }
+        },
+        {
+          "id": "000000223747.jpg",
+          "output": "A person is lying on a bed with a dark blue blanket.",
+          "generated_tokens": 14,
+          "generation_seconds": 3.3619142080133315,
+          "tokens_per_second": 4.164294248386866,
+          "human_reference_metrics": {
+            "max_token_f1": 0.45454545454545453,
+            "max_rouge_l": 0.380952380952381
+          }
+        },
+        {
+          "id": "000000109976.jpg",
+          "output": "A white kitchen with a stove, microwave, and cabinets.",
+          "generated_tokens": 13,
+          "generation_seconds": 3.556125917006284,
+          "tokens_per_second": 3.655663579804851,
+          "human_reference_metrics": {
+            "max_token_f1": 0.7058823529411765,
+            "max_rouge_l": 0.47058823529411764
+          }
+        },
+        {
+          "id": "000000012667.jpg",
+          "output": "A banana is on top of a phone on a desk.",
+          "generated_tokens": 13,
+          "generation_seconds": 3.4576445830025477,
+          "tokens_per_second": 3.7597849310211826,
+          "human_reference_metrics": {
+            "max_token_f1": 0.7000000000000001,
+            "max_rouge_l": 0.7000000000000001
+          }
+        },
+        {
+          "id": "000000482917.jpg",
+          "output": "A person is sitting on a couch with their feet up, and a dog is sitting on their lap.",
+          "generated_tokens": 22,
+          "generation_seconds": 3.99165629199706,
+          "tokens_per_second": 5.511496579529699,
+          "human_reference_metrics": {
+            "max_token_f1": 0.5,
+            "max_rouge_l": 0.5
+          }
+        },
+        {
+          "id": "000000534605.jpg",
+          "output": "Three men are standing around a group of motorcycles in a parking lot.",
+          "generated_tokens": 15,
+          "generation_seconds": 3.569618541005184,
+          "tokens_per_second": 4.202129675115394,
+          "human_reference_metrics": {
+            "max_token_f1": 0.7826086956521738,
+            "max_rouge_l": 0.7826086956521738
+          }
+        },
+        {
+          "id": "000000289393.jpg",
+          "output": "A collection of animal figurines including a giraffe, cow, deer, and a bird are displayed on a shelf.",
+          "generated_tokens": 23,
+          "generation_seconds": 5.080140540987486,
+          "tokens_per_second": 4.527433801177717,
+          "human_reference_metrics": {
+            "max_token_f1": 0.2962962962962963,
+            "max_rouge_l": 0.2962962962962963
+          }
+        },
+        {
+          "id": "000000561256.jpg",
+          "output": "A woman is taking a selfie in a bathroom with green and white tiles.",
+          "generated_tokens": 17,
+          "generation_seconds": 4.280318165998324,
+          "tokens_per_second": 3.9716673716088087,
+          "human_reference_metrics": {
+            "max_token_f1": 0.5925925925925927,
+            "max_rouge_l": 0.5925925925925927
+          }
+        },
+        {
+          "id": "000000338325.jpg",
+          "output": "An American Airlines plane is flying in the sky.",
+          "generated_tokens": 11,
+          "generation_seconds": 4.152475166003569,
+          "tokens_per_second": 2.6490224649763854,
+          "human_reference_metrics": {
+            "max_token_f1": 0.9411764705882353,
+            "max_rouge_l": 0.9411764705882353
+          }
+        },
+        {
+          "id": "000000065485.jpg",
+          "output": "A red and gray four-door SUV is parked in a field with a spare tire mounted on the back.",
+          "generated_tokens": 24,
+          "generation_seconds": 4.919698083002004,
+          "tokens_per_second": 4.878348141509362,
+          "human_reference_metrics": {
+            "max_token_f1": 0.3225806451612903,
+            "max_rouge_l": 0.25806451612903225
+          }
+        },
+        {
+          "id": "000000226662.jpg",
+          "output": "A black and white photo of a motorcycle parked in a parking lot.",
+          "generated_tokens": 15,
+          "generation_seconds": 3.7057423749938607,
+          "tokens_per_second": 4.047771939360693,
+          "human_reference_metrics": {
+            "max_token_f1": 0.761904761904762,
+            "max_rouge_l": 0.6666666666666667
+          }
+        },
+        {
+          "id": "000000011511.jpg",
+          "output": "A bronze statue of two people sitting on a bench with a handbag.",
+          "generated_tokens": 16,
+          "generation_seconds": 5.472753791997093,
+          "tokens_per_second": 2.9235738730649805,
+          "human_reference_metrics": {
+            "max_token_f1": 0.8181818181818181,
+            "max_rouge_l": 0.8181818181818181
+          }
+        },
+        {
+          "id": "000000221754.jpg",
+          "output": "A street corner with a traffic light and a building with a sign that says Zeeman.",
+          "generated_tokens": 20,
+          "generation_seconds": 4.277199542004382,
+          "tokens_per_second": 4.675956733743499,
+          "human_reference_metrics": {
+            "max_token_f1": 0.4615384615384615,
+            "max_rouge_l": 0.38461538461538464
+          }
+        },
+        {
+          "id": "000000249025.jpg",
+          "output": "A yellow rose in a glass vase on a table.",
+          "generated_tokens": 12,
+          "generation_seconds": 26.314191750003374,
+          "tokens_per_second": 0.4560276870369184,
+          "human_reference_metrics": {
+            "max_token_f1": 0.6,
+            "max_rouge_l": 0.6
+          }
+        },
+        {
+          "id": "000000255965.jpg",
+          "output": "A cat with green eyes is sitting on the ground next to a brick wall.",
+          "generated_tokens": 17,
+          "generation_seconds": 22.95270458300365,
+          "tokens_per_second": 0.7406534571349994,
+          "human_reference_metrics": {
+            "max_token_f1": 0.5217391304347827,
+            "max_rouge_l": 0.5217391304347827
+          }
+        },
+        {
+          "id": "000000051598.jpg",
+          "output": "A dirty bathroom with a sink, mirror, and door.",
+          "generated_tokens": 13,
+          "generation_seconds": 26.656535999994958,
+          "tokens_per_second": 0.48768527163478625,
+          "human_reference_metrics": {
+            "max_token_f1": 0.3636363636363637,
+            "max_rouge_l": 0.3636363636363637
+          }
+        },
+        {
+          "id": "000000445846.jpg",
+          "output": "A clean and well-lit kitchen with wooden cabinets, a sink, and a window.",
+          "generated_tokens": 19,
+          "generation_seconds": 10.840706333008711,
+          "tokens_per_second": 1.7526533250095682,
+          "human_reference_metrics": {
+            "max_token_f1": 0.43478260869565216,
+            "max_rouge_l": 0.43478260869565216
+          }
+        },
+        {
+          "id": "000000192871.jpg",
+          "output": "A glass bowl filled with oranges and apples is placed on a table.",
+          "generated_tokens": 15,
+          "generation_seconds": 32.68070129099942,
+          "tokens_per_second": 0.4589864784857338,
+          "human_reference_metrics": {
+            "max_token_f1": 0.8181818181818181,
+            "max_rouge_l": 0.8181818181818181
+          }
+        },
+        {
+          "id": "000000365642.jpg",
+          "output": "A woman is sitting on a toilet on the sidewalk.",
+          "generated_tokens": 12,
+          "generation_seconds": 36.892613833013456,
+          "tokens_per_second": 0.32526836006566084,
+          "human_reference_metrics": {
+            "max_token_f1": 0.8000000000000002,
+            "max_rouge_l": 0.8000000000000002
+          }
+        },
+        {
+          "id": "000000393569.jpg",
+          "output": "A person is sitting on a bunk bed in a bathroom with a toilet and a shower.",
+          "generated_tokens": 19,
+          "generation_seconds": 29.387727541005006,
+          "tokens_per_second": 0.646528384118476,
+          "human_reference_metrics": {
+            "max_token_f1": 0.5185185185185185,
+            "max_rouge_l": 0.4444444444444445
+          }
+        },
+        {
+          "id": "000000116479.jpg",
+          "output": "A bedroom with a bed covered by a white mosquito net and a ceiling fan.",
+          "generated_tokens": 17,
+          "generation_seconds": 44.518756833000225,
+          "tokens_per_second": 0.38186151656864065,
+          "human_reference_metrics": {
+            "max_token_f1": 0.608695652173913,
+            "max_rouge_l": 0.5217391304347827
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,818 @@
+{
+  "method": "AWMP-4",
+  "description": "Activation-Weighted Module Preservation for Metal INT4",
+  "model": "artifacts/models/paligemma-3b-mix-224",
+  "calibration_manifest": "data/benchmarks/coco30/calibration_manifest.json",
+  "calibration_samples": 8,
+  "bits": 4,
+  "group_size": 64,
+  "requested_preserve_fraction": 0.15,
+  "actual_preserved_parameter_fraction": 0.1537037037037037,
+  "fixed_bf16_modules": [
+    "model.vision_tower",
+    "model.multi_modal_projector",
+    "lm_head"
+  ],
+  "preserve_modules": [
+    "model.language_model.layers.9.self_attn.v_proj",
+    "model.language_model.layers.0.mlp.up_proj",
+    "model.language_model.layers.11.self_attn.v_proj",
+    "model.language_model.layers.14.self_attn.q_proj",
+    "model.language_model.layers.9.self_attn.q_proj",
+    "model.language_model.layers.13.self_attn.v_proj",
+    "model.language_model.layers.10.self_attn.v_proj",
+    "model.language_model.layers.4.self_attn.v_proj",
+    "model.language_model.layers.7.self_attn.v_proj",
+    "model.language_model.layers.17.self_attn.v_proj",
+    "model.language_model.layers.3.self_attn.v_proj",
+    "model.language_model.layers.12.self_attn.v_proj",
+    "model.language_model.layers.11.self_attn.q_proj",
+    "model.language_model.layers.9.self_attn.k_proj",
+    "model.language_model.layers.5.self_attn.v_proj",
+    "model.language_model.layers.16.self_attn.v_proj",
+    "model.language_model.layers.8.self_attn.v_proj",
+    "model.language_model.layers.17.mlp.down_proj",
+    "model.language_model.layers.6.self_attn.v_proj",
+    "model.language_model.layers.13.self_attn.q_proj",
+    "model.language_model.layers.14.self_attn.k_proj",
+    "model.language_model.layers.4.self_attn.q_proj",
+    "model.language_model.layers.2.self_attn.v_proj",
+    "model.language_model.layers.10.self_attn.q_proj",
+    "model.language_model.layers.3.self_attn.q_proj",
+    "model.language_model.layers.2.mlp.up_proj",
+    "model.language_model.layers.12.self_attn.q_proj",
+    "model.language_model.layers.3.self_attn.k_proj",
+    "model.language_model.layers.1.mlp.up_proj",
+    "model.language_model.layers.7.self_attn.q_proj",
+    "model.language_model.layers.1.self_attn.q_proj",
+    "model.language_model.layers.16.self_attn.q_proj",
+    "model.language_model.layers.8.self_attn.q_proj",
+    "model.language_model.layers.8.self_attn.k_proj",
+    "model.language_model.layers.7.self_attn.k_proj",
+    "model.language_model.layers.5.self_attn.q_proj",
+    "model.language_model.layers.4.self_attn.k_proj",
+    "model.language_model.layers.17.self_attn.q_proj",
+    "model.language_model.layers.11.self_attn.k_proj",
+    "model.language_model.layers.17.mlp.up_proj",
+    "model.language_model.layers.0.mlp.down_proj",
+    "model.language_model.layers.1.mlp.down_proj"
+  ],
+  "module_scores": [
+    {
+      "module": "model.language_model.layers.9.self_attn.v_proj",
+      "sensitivity": 0.0265438724309206,
+      "parameter_count": 524288,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.0.mlp.up_proj",
+      "sensitivity": 0.025171825662255287,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.11.self_attn.v_proj",
+      "sensitivity": 0.02277233637869358,
+      "parameter_count": 524288,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.14.self_attn.q_proj",
+      "sensitivity": 0.021354125812649727,
+      "parameter_count": 4194304,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.9.self_attn.q_proj",
+      "sensitivity": 0.020837780088186264,
+      "parameter_count": 4194304,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.13.self_attn.v_proj",
+      "sensitivity": 0.02072593756020069,
+      "parameter_count": 524288,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.10.self_attn.v_proj",
+      "sensitivity": 0.020664449781179428,
+      "parameter_count": 524288,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.4.self_attn.v_proj",
+      "sensitivity": 0.01976086013019085,
+      "parameter_count": 524288,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.7.self_attn.v_proj",
+      "sensitivity": 0.019351495429873466,
+      "parameter_count": 524288,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.17.self_attn.v_proj",
+      "sensitivity": 0.01933068409562111,
+      "parameter_count": 524288,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.3.self_attn.v_proj",
+      "sensitivity": 0.018837306648492813,
+      "parameter_count": 524288,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.12.self_attn.v_proj",
+      "sensitivity": 0.01695564016699791,
+      "parameter_count": 524288,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.11.self_attn.q_proj",
+      "sensitivity": 0.016663093119859695,
+      "parameter_count": 4194304,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.9.self_attn.k_proj",
+      "sensitivity": 0.016546811908483505,
+      "parameter_count": 524288,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.5.self_attn.v_proj",
+      "sensitivity": 0.01633317954838276,
+      "parameter_count": 524288,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.16.self_attn.v_proj",
+      "sensitivity": 0.01631917804479599,
+      "parameter_count": 524288,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.8.self_attn.v_proj",
+      "sensitivity": 0.015558051876723766,
+      "parameter_count": 524288,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.17.mlp.down_proj",
+      "sensitivity": 0.015543125569820404,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.6.self_attn.v_proj",
+      "sensitivity": 0.01498835626989603,
+      "parameter_count": 524288,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.13.self_attn.q_proj",
+      "sensitivity": 0.014816666953265667,
+      "parameter_count": 4194304,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.14.self_attn.k_proj",
+      "sensitivity": 0.014480502344667912,
+      "parameter_count": 524288,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.4.self_attn.q_proj",
+      "sensitivity": 0.014393400400876999,
+      "parameter_count": 4194304,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.2.self_attn.v_proj",
+      "sensitivity": 0.014219008386135101,
+      "parameter_count": 524288,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.10.self_attn.q_proj",
+      "sensitivity": 0.014124536886811256,
+      "parameter_count": 4194304,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.3.self_attn.q_proj",
+      "sensitivity": 0.013687105849385262,
+      "parameter_count": 4194304,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.2.mlp.up_proj",
+      "sensitivity": 0.013555789366364479,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.12.self_attn.q_proj",
+      "sensitivity": 0.013223639689385891,
+      "parameter_count": 4194304,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.3.self_attn.k_proj",
+      "sensitivity": 0.013139438815414906,
+      "parameter_count": 524288,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.1.mlp.up_proj",
+      "sensitivity": 0.01275662425905466,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.7.self_attn.q_proj",
+      "sensitivity": 0.012640251778066158,
+      "parameter_count": 4194304,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.1.self_attn.q_proj",
+      "sensitivity": 0.012590852566063404,
+      "parameter_count": 4194304,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.16.self_attn.q_proj",
+      "sensitivity": 0.01230239775031805,
+      "parameter_count": 4194304,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.8.self_attn.q_proj",
+      "sensitivity": 0.01227495912462473,
+      "parameter_count": 4194304,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.8.self_attn.k_proj",
+      "sensitivity": 0.012159457430243492,
+      "parameter_count": 524288,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.7.self_attn.k_proj",
+      "sensitivity": 0.012041804380714893,
+      "parameter_count": 524288,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.5.self_attn.q_proj",
+      "sensitivity": 0.011999518610537052,
+      "parameter_count": 4194304,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.4.self_attn.k_proj",
+      "sensitivity": 0.011921496130526066,
+      "parameter_count": 524288,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.17.self_attn.q_proj",
+      "sensitivity": 0.01188401598483324,
+      "parameter_count": 4194304,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.11.self_attn.k_proj",
+      "sensitivity": 0.011853410862386227,
+      "parameter_count": 524288,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.17.mlp.up_proj",
+      "sensitivity": 0.011834031902253628,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.0.mlp.down_proj",
+      "sensitivity": 0.011736467480659485,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.1.mlp.down_proj",
+      "sensitivity": 0.011669306084513664,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.2.self_attn.q_proj",
+      "sensitivity": 0.011509773321449757,
+      "parameter_count": 4194304,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.2.mlp.down_proj",
+      "sensitivity": 0.011479885317385197,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.15.self_attn.q_proj",
+      "sensitivity": 0.011451290920376778,
+      "parameter_count": 4194304,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.3.mlp.up_proj",
+      "sensitivity": 0.011449494399130344,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.15.self_attn.v_proj",
+      "sensitivity": 0.011182558722794056,
+      "parameter_count": 524288,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.13.mlp.up_proj",
+      "sensitivity": 0.010983208194375038,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.6.self_attn.q_proj",
+      "sensitivity": 0.010836516506969929,
+      "parameter_count": 4194304,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.13.self_attn.k_proj",
+      "sensitivity": 0.010819617658853531,
+      "parameter_count": 524288,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.2.self_attn.k_proj",
+      "sensitivity": 0.010775763541460037,
+      "parameter_count": 524288,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.10.self_attn.k_proj",
+      "sensitivity": 0.010771635919809341,
+      "parameter_count": 524288,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.6.mlp.up_proj",
+      "sensitivity": 0.010727932676672935,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.1.self_attn.k_proj",
+      "sensitivity": 0.010684186592698097,
+      "parameter_count": 524288,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.16.mlp.down_proj",
+      "sensitivity": 0.010644359514117241,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.1.self_attn.v_proj",
+      "sensitivity": 0.010640394873917103,
+      "parameter_count": 524288,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.13.mlp.down_proj",
+      "sensitivity": 0.010487657971680164,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.12.mlp.up_proj",
+      "sensitivity": 0.01048759464174509,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.4.mlp.up_proj",
+      "sensitivity": 0.010452773422002792,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.10.mlp.up_proj",
+      "sensitivity": 0.010335349477827549,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.11.mlp.up_proj",
+      "sensitivity": 0.010285736061632633,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.9.mlp.down_proj",
+      "sensitivity": 0.010248100385069847,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.0.mlp.gate_proj",
+      "sensitivity": 0.010244127362966537,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.17.mlp.gate_proj",
+      "sensitivity": 0.01020173542201519,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.5.mlp.up_proj",
+      "sensitivity": 0.01017899252474308,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.5.self_attn.k_proj",
+      "sensitivity": 0.010097861289978027,
+      "parameter_count": 524288,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.10.mlp.down_proj",
+      "sensitivity": 0.010090580210089684,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.11.mlp.down_proj",
+      "sensitivity": 0.01003037579357624,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.9.mlp.up_proj",
+      "sensitivity": 0.01002589613199234,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.7.mlp.up_proj",
+      "sensitivity": 0.009970596991479397,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.16.mlp.up_proj",
+      "sensitivity": 0.009859936311841011,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.13.mlp.gate_proj",
+      "sensitivity": 0.009817918762564659,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.12.mlp.down_proj",
+      "sensitivity": 0.009782655164599419,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.8.mlp.up_proj",
+      "sensitivity": 0.009759610518813133,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.6.mlp.down_proj",
+      "sensitivity": 0.009642189368605614,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.0.self_attn.k_proj",
+      "sensitivity": 0.009641020558774471,
+      "parameter_count": 524288,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.3.mlp.down_proj",
+      "sensitivity": 0.009546724148094654,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.4.mlp.down_proj",
+      "sensitivity": 0.009528516791760921,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.15.mlp.down_proj",
+      "sensitivity": 0.009419343434274197,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.5.mlp.down_proj",
+      "sensitivity": 0.00939786247909069,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.14.mlp.down_proj",
+      "sensitivity": 0.009342548437416553,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.0.self_attn.q_proj",
+      "sensitivity": 0.009264681488275528,
+      "parameter_count": 4194304,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.0.self_attn.v_proj",
+      "sensitivity": 0.00923416018486023,
+      "parameter_count": 524288,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.12.self_attn.k_proj",
+      "sensitivity": 0.009189605712890625,
+      "parameter_count": 524288,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.14.mlp.up_proj",
+      "sensitivity": 0.009079902432858944,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.17.self_attn.o_proj",
+      "sensitivity": 0.009056873619556427,
+      "parameter_count": 4194304,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.16.mlp.gate_proj",
+      "sensitivity": 0.009049493819475174,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.15.mlp.up_proj",
+      "sensitivity": 0.009019494988024235,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.0.self_attn.o_proj",
+      "sensitivity": 0.008844125084578991,
+      "parameter_count": 4194304,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.13.self_attn.o_proj",
+      "sensitivity": 0.008843348361551762,
+      "parameter_count": 4194304,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.6.self_attn.k_proj",
+      "sensitivity": 0.008752266876399517,
+      "parameter_count": 524288,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.16.self_attn.k_proj",
+      "sensitivity": 0.008694370277225971,
+      "parameter_count": 524288,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.7.self_attn.o_proj",
+      "sensitivity": 0.008686939254403114,
+      "parameter_count": 4194304,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.11.self_attn.o_proj",
+      "sensitivity": 0.008677087724208832,
+      "parameter_count": 4194304,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.15.self_attn.o_proj",
+      "sensitivity": 0.008668624795973301,
+      "parameter_count": 4194304,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.5.self_attn.o_proj",
+      "sensitivity": 0.008641713298857212,
+      "parameter_count": 4194304,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.8.mlp.down_proj",
+      "sensitivity": 0.00863572582602501,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.3.self_attn.o_proj",
+      "sensitivity": 0.008634253405034542,
+      "parameter_count": 4194304,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.11.mlp.gate_proj",
+      "sensitivity": 0.008625312708318233,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.10.mlp.gate_proj",
+      "sensitivity": 0.008602158166468143,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.4.self_attn.o_proj",
+      "sensitivity": 0.00858648493885994,
+      "parameter_count": 4194304,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.1.self_attn.o_proj",
+      "sensitivity": 0.00856827013194561,
+      "parameter_count": 4194304,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.14.self_attn.v_proj",
+      "sensitivity": 0.008544004522264004,
+      "parameter_count": 524288,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.12.mlp.gate_proj",
+      "sensitivity": 0.008504971861839294,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.10.self_attn.o_proj",
+      "sensitivity": 0.008498621173202991,
+      "parameter_count": 4194304,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.6.self_attn.o_proj",
+      "sensitivity": 0.008487500250339508,
+      "parameter_count": 4194304,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.9.self_attn.o_proj",
+      "sensitivity": 0.008469216525554657,
+      "parameter_count": 4194304,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.9.mlp.gate_proj",
+      "sensitivity": 0.008442394435405731,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.16.self_attn.o_proj",
+      "sensitivity": 0.00843721628189087,
+      "parameter_count": 4194304,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.8.self_attn.o_proj",
+      "sensitivity": 0.008308111689984798,
+      "parameter_count": 4194304,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.14.self_attn.o_proj",
+      "sensitivity": 0.008288654498755932,
+      "parameter_count": 4194304,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.12.self_attn.o_proj",
+      "sensitivity": 0.008269481360912323,
+      "parameter_count": 4194304,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.8.mlp.gate_proj",
+      "sensitivity": 0.008221271447837353,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.2.self_attn.o_proj",
+      "sensitivity": 0.00819358043372631,
+      "parameter_count": 4194304,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.14.mlp.gate_proj",
+      "sensitivity": 0.008172182366251945,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.7.mlp.gate_proj",
+      "sensitivity": 0.00806652195751667,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.15.mlp.gate_proj",
+      "sensitivity": 0.00803475733846426,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.2.mlp.gate_proj",
+      "sensitivity": 0.008011555299162865,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.4.mlp.gate_proj",
+      "sensitivity": 0.007973222993314266,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.15.self_attn.k_proj",
+      "sensitivity": 0.00794515572488308,
+      "parameter_count": 524288,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.6.mlp.gate_proj",
+      "sensitivity": 0.00787483062595129,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.5.mlp.gate_proj",
+      "sensitivity": 0.00779558252543211,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.3.mlp.gate_proj",
+      "sensitivity": 0.007631263695657253,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.7.mlp.down_proj",
+      "sensitivity": 0.007175447419285774,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.17.self_attn.k_proj",
+      "sensitivity": 0.006729236338287592,
+      "parameter_count": 524288,
+      "activation_samples": 2080
+    },
+    {
+      "module": "model.language_model.layers.1.mlp.gate_proj",
+      "sensitivity": 0.006419398821890354,
+      "parameter_count": 33554432,
+      "activation_samples": 2080
+    }
+  ]
+}

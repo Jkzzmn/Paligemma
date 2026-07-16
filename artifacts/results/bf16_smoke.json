@@ -1,0 +1,27 @@
+{
+  "environment": {
+    "platform": "macOS-26.5.1-arm64-arm-64bit",
+    "torch": "2.10.0",
+    "mps_available": true
+  },
+  "load": {
+    "model": "artifacts/models/paligemma-3b-mix-224",
+    "precision": "bf16",
+    "device": "mps",
+    "dtype": "bfloat16",
+    "group_size": null,
+    "excluded_modules": [],
+    "parameter_storage_gib": 5.445383520796895
+  },
+  "input": {
+    "image": "data/samples/sample.jpg",
+    "prompt": "caption en"
+  },
+  "output": "A river with snow on the ground and trees.",
+  "timing": {
+    "prompt_tokens": 260,
+    "generated_tokens": 11,
+    "generation_seconds": 6.0009,
+    "tokens_per_second": 1.8331
+  }
+}

@@ -1,14 +1,11 @@
+"""Educational, non-quantized PyTorch implementation of Gemma/PaliGemma."""
+
 import torch
 from torch import nn
 from typing import Optional, Tuple, List
 from torch.nn import CrossEntropyLoss
 import math
-from modeling_siglip import SiglipVisionConfig, SiglipVisionModel
-
-# -------------------- [양자화 관련 추가] --------------------
-# 4비트 양자화를 위해 bitsandbytes 라이브러리 임포트
-# 모든 nn.Linear 레이어를 bnb.Linear4bit으로 대체하여 메모리를 크게 절감합니다.
-# -------------------- [END] --------------------
+from .modeling_siglip import SiglipVisionConfig, SiglipVisionModel
 
 class KVCache():
     def __init__(self) -> None:
@@ -185,7 +182,6 @@ class GemmaMLP(nn.Module):
         self.config = config
         self.hidden_size = config.hidden_size
         self.intermediate_size = config.intermediate_size
-        # 8비트/4비트 양자화 제거 후 nn.Linear로 복원
         self.gate_proj = nn.Linear(self.hidden_size, self.intermediate_size, bias=False)
         self.up_proj = nn.Linear(self.hidden_size, self.intermediate_size, bias=False)
         self.down_proj = nn.Linear(self.intermediate_size, self.hidden_size, bias=False)
@@ -226,13 +222,10 @@ class GemmaAttention(nn.Module):
 
         assert self.hidden_size % self.num_heads == 0            
 
-        # -------------------- [MODIFIED: 4-bit 양자화 적용] --------------------
-        # Q, K, V, O 프로젝션에 bnb.Linear4bit 적용
         self.q_proj = nn.Linear(config.hidden_size, self.head_dim * self.num_heads, bias=config.attention_bias)
         self.k_proj = nn.Linear(config.hidden_size, self.head_dim * self.num_key_value_heads, bias=config.attention_bias)
         self.v_proj = nn.Linear(config.hidden_size, self.head_dim * self.num_key_value_heads, bias=config.attention_bias)
         self.o_proj = nn.Linear(self.head_dim * self.num_heads, config.hidden_size, bias=False)
-        # -------------------- [END MODIFIED] --------------------
         
         self.rotary_emb = GemmaRotaryEmbedding(
             self.head_dim,
@@ -383,17 +376,14 @@ class GemmaForCausalLM(nn.Module):
         self.model = GemmaModel(config)
         self.vocab_size = config.vocab_size
         
-        # -------------------- [MODIFIED: 4-bit 양자화 적용] --------------------
-        # 최종 로짓 헤드에 bnb.Linear4bit 적용
         self.lm_head = nn.Linear(config.hidden_size, config.vocab_size, bias=False)
-        # -------------------- [END MODIFIED] --------------------
 
     def get_input_embeddings(self):
         return self.model.embed_tokens
     
     def tie_weights(self):
         """임베딩과 LM 헤드 가중치를 공유 (가중치 묶기)."""
-        # Linear4bit 가중치 객체가 약간 다르므로, weight.data를 공유합니다.
+        # 입력 embedding과 output projection을 묶어 원본 Gemma 구조를 재현합니다.
         self.lm_head.weight.data = self.model.embed_tokens.weight.data
 
     def forward(
@@ -429,7 +419,6 @@ class GemmaForCausalLM(nn.Module):
 class PaliGemmaMultiModalProjector(nn.Module):
     def __init__(self, config: PaliGemmaConfig):
         super().__init__()
-        # 8비트/4비트 양자화 제거 후 nn.Linear로 복원
         self.linear = nn.Linear(config.vision_config.hidden_size, config.vision_config.projection_dim, bias=True)
 
     def forward(self, image_features):
