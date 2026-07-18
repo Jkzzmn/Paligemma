@@ -13,6 +13,7 @@ paligemma_venv/
 # 일반적인 가상 환경 폴더명도 무시 (안전 조치)
 venv/
 .venv/
+.web-venv/
 
 # ----------------------------------------
 # 3. Python 컴파일 및 캐시
@@ -55,3 +56,7 @@ __pycache__/
 # 기타 로그 및 임시 파일
 *.log
 *.tmp
+
+# Web application runtime
+apps/api/uploads/
+apps/web/.cache/
