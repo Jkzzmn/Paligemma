@@ -1,0 +1,4 @@
+[submodule "integrations/project-web"]
+	path = integrations/project-web
+	url = https://github.com/Jkzzmn/project.git
+

@@ -1,5 +1,9 @@
 # PaliGemma 양자화 및 성능 검증
 
+> **두 가지로 보기:** 정량 분석과 해석은
+> [`docs/EXPERIMENT_REPORT.md`](docs/EXPERIMENT_REPORT.md), 그래프 dashboard와
+> 선택적 모델 데모는 [`apps/`](apps/README.md)에서 확인할 수 있습니다.
+
 PaliGemma의 구조를 PyTorch로 직접 구현한 학습용 코드와, Apple Silicon에서
 재현 가능한 추론·양자화·평가 파이프라인을 함께 제공합니다. 기존의
 `bitsandbytes` 폴백 방식은 양자화를 보장하지 않았기 때문에, 현재는
@@ -152,6 +156,11 @@ Paligemma/
 ├── scripts/                # 실행 자동화
 ├── notebooks/              # 과거 실험/탐색용 notebook
 ├── tests/                  # 단위·정책 검증
+├── apps/
+│   ├── api/                # 결과 API + lazy-loaded PaliGemma backend
+│   └── web/                # 연구 dashboard + 이미지 caption frontend
+├── integrations/
+│   └── project-web         # 초기 웹 프로토타입 원본 submodule
 └── docs/
     ├── figures/            # 재생성 가능한 PNG/PDF 연구 그래프
     └── ...                 # 보고서와 작무역량기술서
@@ -160,6 +169,21 @@ Paligemma/
 `src/paligemma/custom/`은 구조를 직접 구현한 연구·학습 코드이고,
 `src/paligemma/runtime.py`는 양자화 성능 비교 시 구현 오차가 섞이지 않도록
 공식 Transformers 구현을 oracle로 사용하는 실행 코드입니다.
+
+각 파일의 책임은 [`docs/FILE_GUIDE.md`](docs/FILE_GUIDE.md)에 표로 정리했습니다.
+
+## 보고서 dashboard 실행
+
+웹 서버는 저장된 실험 JSON과 그래프만 읽기 때문에 모델을 로드하지 않습니다.
+이미지 캡션 버튼을 눌렀을 때만 PaliGemma가 최초 1회 lazy-load됩니다.
+
+```bash
+.venv/bin/pip install -r apps/api/requirements.txt
+./apps/api/run.sh
+```
+
+브라우저에서 <http://localhost:8000>을 열면 연구 결과와 그래프를 볼 수 있고,
+<http://localhost:8000/docs>에서 backend API 명세를 확인할 수 있습니다.
 
 ## 알려진 실행 환경 주의사항
 

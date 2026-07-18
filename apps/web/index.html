@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="PaliGemma 양자화 연구 결과와 선택적 추론 데모" />
+    <title>PaliGemma · Research to Product</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/assets/styles.css" />
+    <script src="/assets/app.js" defer></script>
+  </head>
+  <body>
+    <header class="nav shell">
+      <a class="brand" href="#top" aria-label="PaliGemma 홈"><span>PG</span>PaliGemma Lab</a>
+      <nav><a href="#results">결과</a><a href="#gallery">그래프</a><a href="#demo">데모</a><a href="/docs">API</a></nav>
+    </header>
+
+    <main id="top">
+      <section class="hero shell">
+        <div class="eyebrow">RESEARCH → PRODUCT</div>
+        <h1>작게 만들고,<br /><em>품질은 지켰습니다.</em></h1>
+        <p>Apple Silicon에서 PaliGemma 3B를 측정하고, 정량 결과를 보고서와 실제 웹 API로 연결한 end-to-end 프로젝트입니다.</p>
+        <div class="actions"><a class="primary" href="#results">결과 살펴보기</a><a class="secondary" href="https://github.com/Jkzzmn/Paligemma">GitHub ↗</a></div>
+        <div class="hero-card"><img src="/figures/memory-quality-pareto.png" alt="모델별 메모리와 품질 Pareto 그래프" /></div>
+      </section>
+
+      <section id="results" class="results shell">
+        <div class="section-copy"><span>01 / MEASURED RESULT</span><h2>실험이 말하는<br />운영 선택</h2><p>동일한 COCO holdout 22장, greedy decoding 조건에서 비교했습니다. 추론을 다시 실행하지 않고 저장된 원시 JSON에서 표시합니다.</p></div>
+        <div class="metrics">
+          <article><small>권장 운영안</small><strong>INT8</strong><p>mixed · group 64</p></article>
+          <article><small>저장량 절감</small><strong>31.78<sup>%</sup></strong><p>5.445 → 3.715 GiB</p></article>
+          <article><small>완전 일치</small><strong>95.45<sup>%</sup></strong><p>BF16 생성 기준</p></article>
+          <article class="accent"><small>연구 후보</small><strong>AWMP-4</strong><p>3.200 GiB · F1 0.5863</p></article>
+        </div>
+      </section>
+
+      <section id="gallery" class="gallery shell">
+        <div class="section-heading"><span>02 / EVIDENCE</span><h2>그래프로 읽는 연구</h2></div>
+        <div class="gallery-grid">
+          <figure class="wide"><img src="/figures/quantization-fidelity.png" alt="양자화 충실도 비교" /><figcaption>Quantization fidelity <b>INT8만 운영 gate 통과</b></figcaption></figure>
+          <figure><img src="/figures/awmp-improvement.png" alt="AWMP 개선량" /><figcaption>AWMP-4 <b>균일 INT4 대비 품질 회복</b></figcaption></figure>
+          <figure><img src="/figures/throughput-comparison.png" alt="처리량 비교" /><figcaption>Throughput <b>BF16이 가장 빠름</b></figcaption></figure>
+          <figure><img src="/figures/caption-quality-comparison.png" alt="캡션 품질 비교" /><figcaption>Lexical quality <b>동일 COCO 22장</b></figcaption></figure>
+          <figure><img src="/figures/model-storage-comparison.png" alt="모델 저장량 비교" /><figcaption>Storage <b>메모리와 품질을 분리해 판단</b></figcaption></figure>
+        </div>
+      </section>
+
+      <section id="demo" class="demo shell">
+        <div class="section-copy"><span>03 / OPTIONAL LIVE DEMO</span><h2>모델 연결도<br />같은 코드로</h2><p>서버 시작만으로 모델은 로드되지 않습니다. 이미지 분석 버튼을 누를 때 최초 1회 로드하므로, 보고서 웹은 가벼운 상태로 바로 확인할 수 있습니다.</p><div id="health" class="status">서버 상태 확인 중…</div></div>
+        <form id="caption-form" class="upload-card">
+          <label id="drop-zone" for="image"><span class="upload-icon">↥</span><strong>이미지를 선택하세요</strong><small>JPEG · PNG · WebP</small><img id="preview" alt="업로드 미리보기" hidden /></label>
+          <input id="image" name="image" type="file" accept="image/jpeg,image/png,image/webp" required hidden />
+          <label class="field">Prompt<input name="prompt" value="caption en" /></label>
+          <button class="primary" type="submit">이미지 분석</button>
+          <output id="output">결과가 여기에 표시됩니다.</output>
+        </form>
+      </section>
+    </main>
+
+    <footer class="shell"><div class="brand"><span>PG</span>PaliGemma Lab</div><p>Research artifacts · Reproducible pipeline · Web API</p></footer>
+  </body>
+</html>
+
